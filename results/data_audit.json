@@ -1,0 +1,463 @@
+{
+  "generated_at_utc": "2026-10-11T14:51:20.476144+00:00",
+  "dataset": "NingLab/ECInstruct",
+  "dataset_revision": "dcaccf511df38f9524cedd3567c2fe2559f794c3",
+  "huggingface_split": "train",
+  "filters": {
+    "task": "Attribute_Value_Extraction",
+    "settings": [
+      "IND_Diverse_Instruction",
+      "OOD_Diverse_Instruction"
+    ]
+  },
+  "grouping": {
+    "train": {
+      "setting": "IND_Diverse_Instruction",
+      "split": "train"
+    },
+    "validation": {
+      "setting": "IND_Diverse_Instruction",
+      "split": "val"
+    },
+    "test_ind": {
+      "setting": "IND_Diverse_Instruction",
+      "split": "test"
+    },
+    "test_ood": {
+      "setting": "OOD_Diverse_Instruction",
+      "split": "test"
+    }
+  },
+  "overall": {
+    "record_count": 13000,
+    "unique_target_attributes": 492,
+    "average_input_characters": 1102.13,
+    "average_input_whitespace_tokens": 166.05,
+    "records_with_missing_value": 4782,
+    "missing_value_record_rate": 0.367846,
+    "answer_value_count": 23546,
+    "missing_answer_value_count": 4782,
+    "missing_answer_value_rate": 0.203092,
+    "input_parse_errors": 0,
+    "output_parse_errors": 0,
+    "missing_target_attribute_count": 0,
+    "top_20_target_attributes": [
+      {
+        "attribute": "type",
+        "count": 2928
+      },
+      {
+        "attribute": "mount type",
+        "count": 746
+      },
+      {
+        "attribute": "style",
+        "count": 597
+      },
+      {
+        "attribute": "silhouette",
+        "count": 433
+      },
+      {
+        "attribute": "material",
+        "count": 414
+      },
+      {
+        "attribute": "pattern",
+        "count": 405
+      },
+      {
+        "attribute": "sleeve style",
+        "count": 401
+      },
+      {
+        "attribute": "special occasion",
+        "count": 346
+      },
+      {
+        "attribute": "neckline",
+        "count": 196
+      },
+      {
+        "attribute": "season",
+        "count": 183
+      },
+      {
+        "attribute": "length",
+        "count": 157
+      },
+      {
+        "attribute": "athletic shoe style",
+        "count": 156
+      },
+      {
+        "attribute": "sugar content",
+        "count": 137
+      },
+      {
+        "attribute": "watch movement",
+        "count": 124
+      },
+      {
+        "attribute": "heel height",
+        "count": 124
+      },
+      {
+        "attribute": "fiction form",
+        "count": 119
+      },
+      {
+        "attribute": "weight",
+        "count": 118
+      },
+      {
+        "attribute": "form",
+        "count": 117
+      },
+      {
+        "attribute": "shape",
+        "count": 112
+      },
+      {
+        "attribute": "size",
+        "count": 107
+      }
+    ]
+  },
+  "groups": {
+    "train": {
+      "record_count": 10000,
+      "unique_target_attributes": 470,
+      "average_input_characters": 1098.7,
+      "average_input_whitespace_tokens": 165.82,
+      "records_with_missing_value": 3744,
+      "missing_value_record_rate": 0.3744,
+      "answer_value_count": 18081,
+      "missing_answer_value_count": 3744,
+      "missing_answer_value_rate": 0.207068,
+      "input_parse_errors": 0,
+      "output_parse_errors": 0,
+      "missing_target_attribute_count": 0,
+      "top_20_target_attributes": [
+        {
+          "attribute": "type",
+          "count": 2452
+        },
+        {
+          "attribute": "style",
+          "count": 490
+        },
+        {
+          "attribute": "silhouette",
+          "count": 372
+        },
+        {
+          "attribute": "material",
+          "count": 342
+        },
+        {
+          "attribute": "pattern",
+          "count": 338
+        },
+        {
+          "attribute": "sleeve style",
+          "count": 336
+        },
+        {
+          "attribute": "special occasion",
+          "count": 287
+        },
+        {
+          "attribute": "neckline",
+          "count": 171
+        },
+        {
+          "attribute": "season",
+          "count": 152
+        },
+        {
+          "attribute": "length",
+          "count": 137
+        },
+        {
+          "attribute": "sugar content",
+          "count": 116
+        },
+        {
+          "attribute": "athletic shoe style",
+          "count": 115
+        },
+        {
+          "attribute": "heel height",
+          "count": 106
+        },
+        {
+          "attribute": "fiction form",
+          "count": 104
+        },
+        {
+          "attribute": "watch movement",
+          "count": 99
+        },
+        {
+          "attribute": "weight",
+          "count": 94
+        },
+        {
+          "attribute": "form",
+          "count": 92
+        },
+        {
+          "attribute": "display",
+          "count": 90
+        },
+        {
+          "attribute": "size",
+          "count": 88
+        },
+        {
+          "attribute": "shape",
+          "count": 86
+        }
+      ]
+    },
+    "validation": {
+      "record_count": 1000,
+      "unique_target_attributes": 208,
+      "average_input_characters": 1104.47,
+      "average_input_whitespace_tokens": 166.5,
+      "records_with_missing_value": 386,
+      "missing_value_record_rate": 0.386,
+      "answer_value_count": 1796,
+      "missing_answer_value_count": 386,
+      "missing_answer_value_rate": 0.214922,
+      "input_parse_errors": 0,
+      "output_parse_errors": 0,
+      "missing_target_attribute_count": 0,
+      "top_20_target_attributes": [
+        {
+          "attribute": "type",
+          "count": 230
+        },
+        {
+          "attribute": "style",
+          "count": 60
+        },
+        {
+          "attribute": "pattern",
+          "count": 39
+        },
+        {
+          "attribute": "sleeve style",
+          "count": 33
+        },
+        {
+          "attribute": "material",
+          "count": 33
+        },
+        {
+          "attribute": "silhouette",
+          "count": 29
+        },
+        {
+          "attribute": "special occasion",
+          "count": 25
+        },
+        {
+          "attribute": "athletic shoe style",
+          "count": 24
+        },
+        {
+          "attribute": "season",
+          "count": 18
+        },
+        {
+          "attribute": "weight",
+          "count": 17
+        },
+        {
+          "attribute": "form",
+          "count": 15
+        },
+        {
+          "attribute": "neckline",
+          "count": 13
+        },
+        {
+          "attribute": "heel style",
+          "count": 12
+        },
+        {
+          "attribute": "shape",
+          "count": 12
+        },
+        {
+          "attribute": "watch movement",
+          "count": 12
+        },
+        {
+          "attribute": "sugar content",
+          "count": 11
+        },
+        {
+          "attribute": "shaft height",
+          "count": 10
+        },
+        {
+          "attribute": "fiction form",
+          "count": 9
+        },
+        {
+          "attribute": "display",
+          "count": 8
+        },
+        {
+          "attribute": "design",
+          "count": 8
+        }
+      ]
+    },
+    "test_ind": {
+      "record_count": 1000,
+      "unique_target_attributes": 208,
+      "average_input_characters": 1101.25,
+      "average_input_whitespace_tokens": 166.28,
+      "records_with_missing_value": 380,
+      "missing_value_record_rate": 0.38,
+      "answer_value_count": 1730,
+      "missing_answer_value_count": 380,
+      "missing_answer_value_rate": 0.219653,
+      "input_parse_errors": 0,
+      "output_parse_errors": 0,
+      "missing_target_attribute_count": 0,
+      "top_20_target_attributes": [
+        {
+          "attribute": "type",
+          "count": 246
+        },
+        {
+          "attribute": "style",
+          "count": 47
+        },
+        {
+          "attribute": "material",
+          "count": 39
+        },
+        {
+          "attribute": "special occasion",
+          "count": 34
+        },
+        {
+          "attribute": "silhouette",
+          "count": 32
+        },
+        {
+          "attribute": "sleeve style",
+          "count": 32
+        },
+        {
+          "attribute": "pattern",
+          "count": 28
+        },
+        {
+          "attribute": "athletic shoe style",
+          "count": 17
+        },
+        {
+          "attribute": "heel height",
+          "count": 14
+        },
+        {
+          "attribute": "shape",
+          "count": 14
+        },
+        {
+          "attribute": "season",
+          "count": 13
+        },
+        {
+          "attribute": "watch movement",
+          "count": 13
+        },
+        {
+          "attribute": "length",
+          "count": 12
+        },
+        {
+          "attribute": "neckline",
+          "count": 12
+        },
+        {
+          "attribute": "size",
+          "count": 12
+        },
+        {
+          "attribute": "form",
+          "count": 10
+        },
+        {
+          "attribute": "shaft height",
+          "count": 10
+        },
+        {
+          "attribute": "sugar content",
+          "count": 10
+        },
+        {
+          "attribute": "heel style",
+          "count": 10
+        },
+        {
+          "attribute": "age group",
+          "count": 9
+        }
+      ]
+    },
+    "test_ood": {
+      "record_count": 1000,
+      "unique_target_attributes": 7,
+      "average_input_characters": 1135.03,
+      "average_input_whitespace_tokens": 167.65,
+      "records_with_missing_value": 272,
+      "missing_value_record_rate": 0.272,
+      "answer_value_count": 1939,
+      "missing_answer_value_count": 272,
+      "missing_answer_value_rate": 0.140278,
+      "input_parse_errors": 0,
+      "output_parse_errors": 0,
+      "missing_target_attribute_count": 0,
+      "top_20_target_attributes": [
+        {
+          "attribute": "mount type",
+          "count": 746
+        },
+        {
+          "attribute": "fan compatibility",
+          "count": 69
+        },
+        {
+          "attribute": "maximum ram",
+          "count": 69
+        },
+        {
+          "attribute": "power",
+          "count": 54
+        },
+        {
+          "attribute": "bit type",
+          "count": 30
+        },
+        {
+          "attribute": "riding mower type",
+          "count": 21
+        },
+        {
+          "attribute": "key action",
+          "count": 11
+        }
+      ]
+    }
+  },
+  "excluded_group_count": 0,
+  "excluded_setting_split_pairs": []
+}
