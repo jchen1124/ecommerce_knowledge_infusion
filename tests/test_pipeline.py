@@ -33,19 +33,27 @@ class PromptTests(unittest.TestCase):
         self.assertNotIn("Retrieved attribute knowledge", prompt)
         self.assertIn("Target attribute: pattern", prompt)
 
+    def test_all_conditions_share_strict_span_and_json_rules(self):
+        for condition in ("baseline", "whole_guide", "shallow", "semi_deep"):
+            guide = None if condition == "baseline" else self.guide
+            messages = build_messages(condition, self.record, guide)
+            combined_prompt = "\n".join(message["content"] for message in messages)
+            self.assertIn("shortest span", combined_prompt)
+            self.assertIn("Never output bare None", combined_prompt)
+
     def test_whole_guide_contains_all_entries(self):
         messages = build_messages("whole_guide", self.record, self.guide)
         prompt = messages[1]["content"]
         self.assertIn("Attribute knowledge guide", prompt)
         for attribute in self.guide:
-            self.assertIn(f'"{attribute}"', prompt)
+            self.assertIn(f'"{attribute}":', prompt)
 
     def test_shallow_retrieves_matching_entry(self):
         messages = build_messages("shallow", self.record, self.guide)
         prompt = messages[1]["content"]
         self.assertIn("Retrieved attribute knowledge", prompt)
-        self.assertIn('"pattern": {', prompt)
-        self.assertNotIn('"type": {', prompt)
+        self.assertIn('"pattern":{', prompt)
+        self.assertNotIn('"type":{', prompt)
 
     def test_alias_retrieval(self):
         match = retrieve_guide_entry("surface pattern", self.guide)
@@ -57,6 +65,7 @@ class PromptTests(unittest.TestCase):
         self.assertIn('"expected_type"', prompt)
         self.assertIn('"normalization_rule"', prompt)
         self.assertIn('"raw_value"', prompt)
+        self.assertIn("must quote supporting product text", prompt)
 
     def test_preliminary_model_is_pinned(self):
         self.assertEqual(DEFAULT_MODEL, "Qwen/Qwen2.5-1.5B-Instruct")
@@ -136,6 +145,10 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(report["overall"]["source_accuracy"], 1.0)
         self.assertEqual(report["overall"]["joint_value_source_accuracy"], 1.0)
         self.assertEqual(report["overall"]["token_f1"], 1.0)
+        self.assertEqual(report["macro_over_attributes"]["attribute_count"], 1)
+        self.assertEqual(
+            report["macro_over_attributes"]["normalized_exact_match"], 1.0
+        )
 
     def test_invalid_output_gets_no_missing_detection_credit(self):
         result = {

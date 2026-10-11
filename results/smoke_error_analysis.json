@@ -1,0 +1,2075 @@
+{
+  "scope": "validation-only smoke predictions generated before prompt revision",
+  "test_outputs_used": false,
+  "conditions": [
+    {
+      "condition": "baseline",
+      "prediction_path": "results/raw_predictions/baseline_smoke.jsonl",
+      "metrics": {
+        "count": 25,
+        "valid_json_rate": 0.88,
+        "normalized_exact_match": 0.24,
+        "token_f1": 0.430286,
+        "source_accuracy": 0.36,
+        "joint_value_source_accuracy": 0.04,
+        "missing_value_detection_accuracy": 0.72
+      },
+      "value_outcome_counts": {
+        "correct_value": 6,
+        "invalid_json": 3,
+        "over_extracted_span": 6,
+        "unsupported_value_on_missing_record": 4,
+        "wrong_or_paraphrased_value": 6
+      },
+      "source_error_count": 16,
+      "evidence_field_name_count": 0,
+      "errors": [
+        {
+          "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Bedding Duvet Cover Set",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "piece",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "duvet cover set",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Running Shoe",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "shoes",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "enamel thinner",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "paint thinner",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thin enamel paints",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "thinning enamel paints",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thins enamel paints",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Lenses",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "300mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product title"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom range",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom power yet is as compact as a standard zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "50mm",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "LED Light Bulb",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "insulated",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "hoody",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "LeBron X 10 Low King James",
+          "predicted_source": "product feature",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Advent calendar",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Floral Print One Piece Bathing Suits",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product title"
+            },
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+          "attribute": "style",
+          "category": "invalid_json",
+          "predicted_value": null,
+          "predicted_source": null,
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": "Invalid JSON: Expecting value"
+        },
+        {
+          "record_id": "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29",
+          "attribute": "silhouette",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Open-Toe",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "pump",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Slip-on design with a stretchy upper provides easy on/off.",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "631dee626393322e7d69d43f48f19359467f4fc32211e017c1957fcac7dc7e95",
+          "attribute": "silhouette",
+          "category": "correct_value",
+          "predicted_value": "oxford",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "oxford",
+              "source": "product title"
+            },
+            {
+              "attribute": "silhouette",
+              "value": "oxford",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+          "attribute": "silhouette",
+          "category": "invalid_json",
+          "predicted_value": null,
+          "predicted_source": null,
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "band",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": "Invalid JSON: Expecting value"
+        },
+        {
+          "record_id": "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+          "attribute": "silhouette",
+          "category": "invalid_json",
+          "predicted_value": null,
+          "predicted_source": null,
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": "Invalid JSON: Expecting value"
+        },
+        {
+          "record_id": "5477ed5cd9999f8242f9fee9bfb8830fdcef28d3910073e222098a262128b06c",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "super absorbent ceramic stoneware",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "hammered ceramic",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "5e57d6995a60475d18a5f015919d49461a6e968dd58a94f8774df8de2ac8ef17",
+          "attribute": "material",
+          "category": "correct_value",
+          "predicted_value": "wood",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "834481dd8679ff0d9c877e5c664ad9700db4623268fc064c6d58deb3cfb80758",
+          "attribute": "material",
+          "category": "correct_value",
+          "predicted_value": "ceramic",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "Satin Nickel",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "7841a2ad938369720f667748a2ff2e3065a644f4e91b53dbae8a67817170d4f4",
+          "attribute": "pattern",
+          "category": "correct_value",
+          "predicted_value": "Leopard",
+          "predicted_source": "product feature",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "leopard",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2",
+          "attribute": "pattern",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Peony flower",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product description"
+            },
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "bc8071ec6352fa6a2758cfd6509b39829235d194820726c73416ac5e26e5cd18",
+          "attribute": "pattern",
+          "category": "correct_value",
+          "predicted_value": "Floral",
+          "predicted_source": "product feature",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "floral",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+          "attribute": "pattern",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Crossgrain",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        }
+      ]
+    },
+    {
+      "condition": "whole_guide",
+      "prediction_path": "results/raw_predictions/whole_guide_smoke.jsonl",
+      "metrics": {
+        "count": 25,
+        "valid_json_rate": 1.0,
+        "normalized_exact_match": 0.28,
+        "token_f1": 0.510667,
+        "source_accuracy": 0.6,
+        "joint_value_source_accuracy": 0.24,
+        "missing_value_detection_accuracy": 0.76
+      },
+      "value_outcome_counts": {
+        "correct_value": 7,
+        "false_missing": 1,
+        "over_extracted_span": 8,
+        "unsupported_value_on_missing_record": 5,
+        "wrong_or_paraphrased_value": 4
+      },
+      "source_error_count": 10,
+      "evidence_field_name_count": 0,
+      "errors": [
+        {
+          "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Bedding Set",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "piece",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "duvet cover set",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Running Shoe",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "shoes",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "enamel thinner",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "paint thinner",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thin enamel paints",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "thinning enamel paints",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thins enamel paints",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Four Thirds Lens",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "300mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product title"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom range",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom power yet is as compact as a standard zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "50mm",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "LED Light Bulb",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "insulated",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "hoody",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "basketball shoes",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Advent calendar",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Floral Print One Piece Bathing Suits",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product title"
+            },
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Turbo Tent",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29",
+          "attribute": "silhouette",
+          "category": "over_extracted_span",
+          "predicted_value": "open-toe pump",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "pump",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "sandals",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+          "attribute": "silhouette",
+          "category": "false_missing",
+          "predicted_value": "none",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "band",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "bracelet",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "5477ed5cd9999f8242f9fee9bfb8830fdcef28d3910073e222098a262128b06c",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "super absorbent ceramic stoneware",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "hammered ceramic",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "Satin Nickel",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Peony flower print",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product description"
+            },
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+          "attribute": "pattern",
+          "category": "correct_value",
+          "predicted_value": "None",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        }
+      ]
+    },
+    {
+      "condition": "shallow",
+      "prediction_path": "results/raw_predictions/shallow_smoke.jsonl",
+      "metrics": {
+        "count": 25,
+        "valid_json_rate": 1.0,
+        "normalized_exact_match": 0.24,
+        "token_f1": 0.450667,
+        "source_accuracy": 0.64,
+        "joint_value_source_accuracy": 0.2,
+        "missing_value_detection_accuracy": 0.76
+      },
+      "value_outcome_counts": {
+        "correct_value": 6,
+        "over_extracted_span": 7,
+        "unsupported_value_on_missing_record": 6,
+        "wrong_or_paraphrased_value": 6
+      },
+      "source_error_count": 9,
+      "evidence_field_name_count": 0,
+      "errors": [
+        {
+          "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Moroccan Medallion Navy Blue White Cotton Bedding Duvet Cover Set Full/Queen",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "piece",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "duvet cover set",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Running Shoe",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "shoes",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "enamel thinner",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "paint thinner",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thin enamel paints",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "thinning enamel paints",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thins enamel paints",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Four Thirds Lens",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "300mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product title"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom range",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom power yet is as compact as a standard zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "50mm",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "LED Light Bulb",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "faux fur overcoat",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "hoody",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Air Max Lebron X 10 Low",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Advent calendar",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b",
+          "attribute": "style",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Floral Print One Piece Bathing Suits",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product title"
+            },
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Turbolite",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29",
+          "attribute": "silhouette",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Open-Toe",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "pump",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "sandals",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+          "attribute": "silhouette",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Stainless steel",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "band",
+              "source": "product title"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Fashion style",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "hammered ceramic",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "Satin Nickel",
+          "predicted_source": "product_feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product description"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "7841a2ad938369720f667748a2ff2e3065a644f4e91b53dbae8a67817170d4f4",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Leopard Print",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "leopard",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Peony Flower Print",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product description"
+            },
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+          "attribute": "pattern",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "crossgrain",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        }
+      ]
+    },
+    {
+      "condition": "semi_deep",
+      "prediction_path": "results/raw_predictions/semi_deep_smoke.jsonl",
+      "metrics": {
+        "count": 25,
+        "valid_json_rate": 1.0,
+        "normalized_exact_match": 0.12,
+        "token_f1": 0.443429,
+        "source_accuracy": 0.68,
+        "joint_value_source_accuracy": 0.04,
+        "missing_value_detection_accuracy": 0.8
+      },
+      "value_outcome_counts": {
+        "correct_value": 3,
+        "false_missing": 1,
+        "over_extracted_span": 13,
+        "unsupported_value_on_missing_record": 4,
+        "wrong_or_paraphrased_value": 4
+      },
+      "source_error_count": 8,
+      "evidence_field_name_count": 18,
+      "errors": [
+        {
+          "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Bedding Duvet Cover Set Full/Queen",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "piece",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "set",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "duvet cover set",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "Running Shoe",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "shoes",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "shoe",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Enamel Thinner",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "paint thinner",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thin enamel paints",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "thinning enamel paints",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "thins enamel paints",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+          "attribute": "type",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Four Thirds Lens",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "300mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product title"
+            },
+            {
+              "attribute": "type",
+              "value": "150mm",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom range",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "zoom power yet is as compact as a standard zoom lens",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "50mm",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+          "attribute": "type",
+          "category": "over_extracted_span",
+          "predicted_value": "LED Light Bulb",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product description"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product feature"
+            },
+            {
+              "attribute": "type",
+              "value": "led",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+          "attribute": "style",
+          "category": "over_extracted_span",
+          "predicted_value": "Timeless Down Hoody Faux Fur Overcoat",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "hoody",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+          "attribute": "style",
+          "category": "correct_value",
+          "predicted_value": "None",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Advent Calendar",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b",
+          "attribute": "style",
+          "category": "over_extracted_span",
+          "predicted_value": "Floral Print One Piece Bathing Suits lovely Backless Swimdress",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product title"
+            },
+            {
+              "attribute": "style",
+              "value": "swimdress",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+          "attribute": "style",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Turbolite 3 Turbo Tent",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "style",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29",
+          "attribute": "silhouette",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Open-Toe",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "pump",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "Nike Sunray 9 (TD)",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "631dee626393322e7d69d43f48f19359467f4fc32211e017c1957fcac7dc7e95",
+          "attribute": "silhouette",
+          "category": "false_missing",
+          "predicted_value": "None",
+          "predicted_source": "None",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "oxford",
+              "source": "product title"
+            },
+            {
+              "attribute": "silhouette",
+              "value": "oxford",
+              "source": "product feature"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+          "attribute": "silhouette",
+          "category": "wrong_or_paraphrased_value",
+          "predicted_value": "Carbon Fiber",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "band",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+          "attribute": "silhouette",
+          "category": "unsupported_value_on_missing_record",
+          "predicted_value": "beaded bracelet",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "silhouette",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "5477ed5cd9999f8242f9fee9bfb8830fdcef28d3910073e222098a262128b06c",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "super absorbent ceramic stoneware",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "Hammered Ceramic",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "5e57d6995a60475d18a5f015919d49461a6e968dd58a94f8774df8de2ac8ef17",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "wood with gold foil finish",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "wood",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "834481dd8679ff0d9c877e5c664ad9700db4623268fc064c6d58deb3cfb80758",
+          "attribute": "material",
+          "category": "correct_value",
+          "predicted_value": "ceramic",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "ceramic",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+          "attribute": "material",
+          "category": "over_extracted_span",
+          "predicted_value": "satin nickel",
+          "predicted_source": "product feature",
+          "gold": [
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product title"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product feature"
+            },
+            {
+              "attribute": "material",
+              "value": "nickel",
+              "source": "product description"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "62b9d361d5bf7a11d5e0ae500bc0b0fc698e739dadf2ae76d08e194dce50b628",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "striped yoke",
+          "predicted_source": "product description",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "striped",
+              "source": "product description"
+            },
+            {
+              "attribute": "pattern",
+              "value": "stripe",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        },
+        {
+          "record_id": "7841a2ad938369720f667748a2ff2e3065a644f4e91b53dbae8a67817170d4f4",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Leopard Print",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "leopard",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Peony Flower Print",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product description"
+            },
+            {
+              "attribute": "pattern",
+              "value": "flower print",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "bc8071ec6352fa6a2758cfd6509b39829235d194820726c73416ac5e26e5cd18",
+          "attribute": "pattern",
+          "category": "over_extracted_span",
+          "predicted_value": "Floral Printed",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "floral",
+              "source": "product title"
+            }
+          ],
+          "source_correct": true,
+          "evidence_is_field_name": true,
+          "parse_error": null
+        },
+        {
+          "record_id": "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+          "attribute": "pattern",
+          "category": "correct_value",
+          "predicted_value": "None",
+          "predicted_source": "product title",
+          "gold": [
+            {
+              "attribute": "pattern",
+              "value": "None",
+              "source": "None"
+            }
+          ],
+          "source_correct": false,
+          "evidence_is_field_name": false,
+          "parse_error": null
+        }
+      ]
+    }
+  ]
+}

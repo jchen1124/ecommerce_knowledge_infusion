@@ -1,0 +1,384 @@
+{
+  "generated_at_utc": "2026-10-11T22:30:49.606358+00:00",
+  "guide_path": "knowledge/attribute_guide.json",
+  "guide_sha256": "b7000271705e655ca818117803fbd8ecff096d007ebc6ee9935557f689f1ef50",
+  "selection_path": "knowledge/final_attribute_selection.json",
+  "selection_sha256": "4e21abc1722cad0addded9fd6b9f47f174c17aa2f26ecd5f31d1d7890117dd9e",
+  "guide_entry_count": 20,
+  "schema_errors": [],
+  "selection": {
+    "ind_attributes": [
+      "type",
+      "material",
+      "style",
+      "sleeve style",
+      "special occasion",
+      "pattern",
+      "silhouette",
+      "heel height",
+      "quantity",
+      "form",
+      "athletic shoe style",
+      "weight",
+      "neckline"
+    ],
+    "ood_attributes": [
+      "mount type",
+      "maximum ram",
+      "fan compatibility",
+      "power",
+      "bit type",
+      "riding mower type",
+      "key action"
+    ],
+    "selection_policy": {
+      "ind": "The five pilot attributes plus the eight most frequent uncovered attributes in the fixed 500-record IND subset.",
+      "ood": "All seven target attributes present in the fixed 500-record OOD subset. Only target names and counts were used; OOD gold answers were not inspected.",
+      "guide_scope": "Twenty total entries, within the project's planned 20-to-40-entry final guide range."
+    }
+  },
+  "calibration_sources": [
+    "data/processed/ave_train.jsonl",
+    "data/processed/ave_validation.jsonl"
+  ],
+  "test_answer_accessed": false,
+  "test_coverage": {
+    "ind": {
+      "total_records": 500,
+      "covered_records": 276,
+      "coverage_rate": 0.552
+    },
+    "ood": {
+      "total_records": 500,
+      "covered_records": 500,
+      "coverage_rate": 1.0
+    }
+  },
+  "entries": [
+    {
+      "attribute": "type",
+      "guide_key": "type",
+      "role": "IND",
+      "calibration_records": 287,
+      "calibration_missing_records": 30,
+      "top_non_missing_values": [
+        "boot",
+        "shoes",
+        "shoe",
+        "sandal",
+        "flag"
+      ],
+      "observed_sources": [
+        "product brand",
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "material",
+      "guide_key": "material",
+      "role": "IND",
+      "calibration_records": 40,
+      "calibration_missing_records": 10,
+      "top_non_missing_values": [
+        "ceramic",
+        "nickel",
+        "wood",
+        "plastic",
+        "glass"
+      ],
+      "observed_sources": [
+        "product brand",
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "style",
+      "guide_key": "style",
+      "role": "IND",
+      "calibration_records": 61,
+      "calibration_missing_records": 21,
+      "top_non_missing_values": [
+        "casual",
+        "panel",
+        "crew",
+        "converse",
+        "truck tent"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "sleeve style",
+      "guide_key": "sleeve_style",
+      "role": "IND",
+      "calibration_records": 39,
+      "calibration_missing_records": 2,
+      "top_non_missing_values": [
+        "short sleeve",
+        "sleeveless",
+        "short-sleeve",
+        "long sleeve",
+        "tank top"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "special occasion",
+      "guide_key": "special_occasion",
+      "role": "IND",
+      "calibration_records": 29,
+      "calibration_missing_records": 22,
+      "top_non_missing_values": [
+        "thanksgiving",
+        "birthday",
+        "santa",
+        "wedding",
+        "baby shower"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "pattern",
+      "guide_key": "pattern",
+      "role": "IND",
+      "calibration_records": 56,
+      "calibration_missing_records": 30,
+      "top_non_missing_values": [
+        "floral",
+        "stripe",
+        "argyle",
+        "camo cargo shorts",
+        "plaid"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "silhouette",
+      "guide_key": "silhouette",
+      "role": "IND",
+      "calibration_records": 37,
+      "calibration_missing_records": 6,
+      "top_non_missing_values": [
+        "band",
+        "stud",
+        "pumps",
+        "pump",
+        "dangle"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "heel height",
+      "guide_key": "heel_height",
+      "role": "IND",
+      "calibration_records": 8,
+      "calibration_missing_records": 2,
+      "top_non_missing_values": [
+        "flats",
+        "flat",
+        "high heel",
+        "flat heel",
+        "flat sandal"
+      ],
+      "observed_sources": [
+        "product description",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "quantity",
+      "guide_key": "quantity",
+      "role": "IND",
+      "calibration_records": 7,
+      "calibration_missing_records": 4,
+      "top_non_missing_values": [
+        "8",
+        "set of 3",
+        "pack of 6 printed star",
+        "pack of 6"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "form",
+      "guide_key": "form",
+      "role": "IND",
+      "calibration_records": 15,
+      "calibration_missing_records": 6,
+      "top_non_missing_values": [
+        "packets",
+        "pad",
+        "pads",
+        "bear",
+        "cup"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "athletic shoe style",
+      "guide_key": "athletic_shoe_style",
+      "role": "IND",
+      "calibration_records": 15,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [
+        "running shoes",
+        "walking",
+        "running shoe",
+        "running",
+        "tennis"
+      ],
+      "observed_sources": [
+        "product brand",
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "weight",
+      "guide_key": "weight",
+      "role": "IND",
+      "calibration_records": 16,
+      "calibration_missing_records": 15,
+      "top_non_missing_values": [
+        "1 lb"
+      ],
+      "observed_sources": [
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "neckline",
+      "guide_key": "neckline",
+      "role": "IND",
+      "calibration_records": 24,
+      "calibration_missing_records": 2,
+      "top_non_missing_values": [
+        "polo",
+        "crew neck",
+        "v-neck",
+        "scoop neck",
+        "polo collar"
+      ],
+      "observed_sources": [
+        "product description",
+        "product feature",
+        "product title"
+      ],
+      "validation_status": "schema + train/validation labels"
+    },
+    {
+      "attribute": "mount type",
+      "guide_key": "mount_type",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "maximum ram",
+      "guide_key": "maximum_ram",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "fan compatibility",
+      "guide_key": "fan_compatibility",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "power",
+      "guide_key": "power",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "bit type",
+      "guide_key": "bit_type",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "riding mower type",
+      "guide_key": "riding_mower_type",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    },
+    {
+      "attribute": "key action",
+      "guide_key": "key_action",
+      "role": "OOD",
+      "calibration_records": 0,
+      "calibration_missing_records": 0,
+      "top_non_missing_values": [],
+      "observed_sources": [],
+      "validation_status": "schema/retrieval only (OOD-only)"
+    }
+  ]
+}

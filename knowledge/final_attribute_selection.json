@@ -1,0 +1,31 @@
+{
+  "ind_attributes": [
+    "type",
+    "material",
+    "style",
+    "sleeve style",
+    "special occasion",
+    "pattern",
+    "silhouette",
+    "heel height",
+    "quantity",
+    "form",
+    "athletic shoe style",
+    "weight",
+    "neckline"
+  ],
+  "ood_attributes": [
+    "mount type",
+    "maximum ram",
+    "fan compatibility",
+    "power",
+    "bit type",
+    "riding mower type",
+    "key action"
+  ],
+  "selection_policy": {
+    "ind": "The five pilot attributes plus the eight most frequent uncovered attributes in the fixed 500-record IND subset.",
+    "ood": "All seven target attributes present in the fixed 500-record OOD subset. Only target names and counts were used; OOD gold answers were not inspected.",
+    "guide_scope": "Twenty total entries, within the project's planned 20-to-40-entry final guide range."
+  }
+}

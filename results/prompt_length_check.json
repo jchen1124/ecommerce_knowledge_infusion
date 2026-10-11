@@ -1,0 +1,61 @@
+{
+  "generated_at_utc": "2026-10-11T22:30:55.304081+00:00",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "max_position_embeddings": 32768,
+  "model_weights_loaded": false,
+  "responses_generated": false,
+  "records": {
+    "validation_smoke_first": {
+      "path": "data/processed/ave_smoke_validation.jsonl",
+      "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+      "selection_method": "first",
+      "input_tokens": {
+        "baseline": 740,
+        "whole_guide": 4948,
+        "shallow": 958,
+        "semi_deep": 1104
+      },
+      "prompt_characters": {
+        "baseline": 3297,
+        "whole_guide": 25661,
+        "shallow": 4475,
+        "semi_deep": 5196
+      }
+    },
+    "final_ind_longest_input": {
+      "path": "data/processed/ave_final_ind.jsonl",
+      "record_id": "68f0a12abc65573425090d9110c22f212b097f4c90efe60ca1206a2ef599c7f8",
+      "selection_method": "longest",
+      "input_tokens": {
+        "baseline": 1268,
+        "whole_guide": 5476,
+        "shallow": 1486,
+        "semi_deep": 1632
+      },
+      "prompt_characters": {
+        "baseline": 6254,
+        "whole_guide": 28618,
+        "shallow": 7432,
+        "semi_deep": 8153
+      }
+    },
+    "final_ood_longest_input": {
+      "path": "data/processed/ave_final_ood.jsonl",
+      "record_id": "e0bc113956158600ce22b5a857ed9c9592e8b156d4ec02fdb44b5922382b8cc0",
+      "selection_method": "longest",
+      "input_tokens": {
+        "baseline": 1825,
+        "whole_guide": 6033,
+        "shallow": 2071,
+        "semi_deep": 2217
+      },
+      "prompt_characters": {
+        "baseline": 7766,
+        "whole_guide": 30130,
+        "shallow": 9121,
+        "semi_deep": 9842
+      }
+    }
+  }
+}

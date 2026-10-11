@@ -21,7 +21,7 @@ The repository now contains:
 
 - A full AVE data audit in `results/data_audit.md`
 - Fixed train, validation, IND test, and OOD test subsets in `data/processed/`
-- Five initial entries in `knowledge/attribute_guide.json`
+- Twenty entries in `knowledge/attribute_guide.json`
 - A balanced 25-record validation smoke set with five examples each for `type`, `style`, `silhouette`, `material`, and `pattern`
 - Prompt builders for baseline, whole-guide, shallow, and semi-deep conditions
 - A strict JSON output parser, deterministic model runner, and evaluation code
@@ -50,3 +50,39 @@ python -m src.evaluate \
 ```
 
 The IND and OOD test subsets are evaluation-only and should remain untouched until the guide, prompts, parser, and retrieval rules are frozen.
+
+## Final experiment preparation
+
+The final attribute selection contains thirteen IND attributes and all seven OOD attributes. Regenerate and verify the fixed guide-covered evaluation files without inspecting test answers:
+
+```bash
+python scripts/prepare_final_evaluation.py
+python scripts/validate_attribute_guide.py
+```
+
+This creates:
+
+- `data/processed/ave_final_ind.jsonl` with 276 guide-covered IND records
+- `data/processed/ave_final_ood.jsonl` with all 500 OOD records
+- `data/processed/final_evaluation_manifest.json` with ordered record IDs and checksums
+
+The whole-guide condition receives all twenty entries. The JSON is serialized compactly to reduce prompt tokens, but no guide content is removed. Prompt lengths can be checked without loading model weights:
+
+```bash
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
+  python scripts/check_prompt_lengths.py
+```
+
+For the actual experiment, use a GPU environment and provide explicit input and output paths. For example:
+
+```bash
+python -m src.model_runner \
+  --condition baseline \
+  --input data/processed/ave_final_ind.jsonl \
+  --output results/raw_predictions/final_ind_baseline.jsonl
+
+python -m src.evaluate \
+  --predictions results/raw_predictions/final_ind_baseline.jsonl
+```
+
+Repeat that command for `whole_guide`, `shallow`, and `semi_deep`, and then repeat all four conditions with `ave_final_ood.jsonl`. Every condition within a split must use the same frozen file. Report both overall metrics and `macro_over_attributes`, because the OOD attribute frequencies are imbalanced.

@@ -8,6 +8,14 @@ from pathlib import Path
 
 
 MISSING_VALUES = {"", "none", "null"}
+RATE_METRICS = (
+    "valid_json_rate",
+    "normalized_exact_match",
+    "token_f1",
+    "source_accuracy",
+    "joint_value_source_accuracy",
+    "missing_value_detection_accuracy",
+)
 
 
 def normalize_text(value):
@@ -154,6 +162,23 @@ def aggregate(scored_records):
     }
 
 
+def macro_average(attribute_reports):
+    """Give each target attribute equal weight regardless of record count."""
+    if not attribute_reports:
+        return {"attribute_count": 0, **{metric: None for metric in RATE_METRICS}}
+    return {
+        "attribute_count": len(attribute_reports),
+        **{
+            metric: round(
+                sum(report[metric] for report in attribute_reports.values())
+                / len(attribute_reports),
+                6,
+            )
+            for metric in RATE_METRICS
+        },
+    }
+
+
 def evaluate_file(prediction_path):
     with prediction_path.open(encoding="utf-8") as file:
         results = [json.loads(line) for line in file if line.strip()]
@@ -165,15 +190,17 @@ def evaluate_file(prediction_path):
     for record in scored_records:
         by_attribute_records[record["attribute"]].append(record)
 
+    by_attribute = {
+        attribute: aggregate(records)
+        for attribute, records in sorted(by_attribute_records.items())
+    }
     return {
         "prediction_file": str(prediction_path),
         "condition": results[0]["condition"] if results else None,
         "model": results[0]["model"] if results else None,
         "overall": aggregate(scored_records),
-        "by_attribute": {
-            attribute: aggregate(records)
-            for attribute, records in sorted(by_attribute_records.items())
-        },
+        "macro_over_attributes": macro_average(by_attribute),
+        "by_attribute": by_attribute,
         "records": scored_records,
     }
 

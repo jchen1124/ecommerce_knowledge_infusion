@@ -15,7 +15,8 @@
     "evidence_sources": [
       "product title",
       "product feature",
-      "product description"
+      "product description",
+      "product brand"
     ],
     "normalization_rules": [
       "Extract only a product kind that is explicitly stated in the listing.",
@@ -126,7 +127,8 @@
     "evidence_sources": [
       "product title",
       "product feature",
-      "product description"
+      "product description",
+      "product brand"
     ],
     "normalization_rules": [
       "Extract only materials explicitly stated in the listing.",
@@ -181,6 +183,605 @@
       "graphic theme",
       "style",
       "material"
+    ]
+  },
+  "sleeve_style": {
+    "canonical_name": "sleeve style",
+    "definition": "The explicitly named length, cut, or construction style of a garment's sleeves or sleeveless arm opening.",
+    "aliases": [
+      "sleeve type",
+      "sleeve",
+      "garment sleeve style"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel",
+      "costumes",
+      "uniforms"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly stated sleeve length, cut, or construction.",
+      "Use the shortest phrase that preserves the complete sleeve-style meaning.",
+      "Preserve meaningful wording and hyphenation rather than replacing it with a synonym.",
+      "Do not treat garment length, neckline, fit, or general product type as sleeve style.",
+      "Do not infer sleeve style from category, season, gender, or an image.",
+      "Return None when no sleeve style is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "garment type",
+      "neckline",
+      "fit",
+      "silhouette",
+      "garment length"
+    ]
+  },
+  "special_occasion": {
+    "canonical_name": "special occasion",
+    "definition": "A named event, holiday, ceremony, or celebration for which the product is explicitly designed, themed, or presented as suitable.",
+    "aliases": [
+      "occasion",
+      "event occasion",
+      "holiday occasion"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel",
+      "gifts",
+      "decorations",
+      "party supplies",
+      "general merchandise"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an occasion explicitly associated with the product's design, theme, or intended use.",
+      "Use the shortest stated name of the event, holiday, ceremony, or celebration.",
+      "Preserve the listing's wording rather than replacing it with a broader season or audience.",
+      "Do not infer an occasion from color, style, recipient, or season alone.",
+      "Do not select an event mentioned only as generic marketing unless the listing connects the product to that occasion.",
+      "Return None when no special occasion is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "season",
+      "theme",
+      "recipient",
+      "style",
+      "intended use"
+    ]
+  },
+  "heel_height": {
+    "canonical_name": "heel height",
+    "definition": "The explicitly stated vertical heel measurement or named heel-height category of footwear.",
+    "aliases": [
+      "shoe heel height",
+      "heel measurement",
+      "heel category"
+    ],
+    "value_type": "categorical_or_numeric_with_unit",
+    "common_units": [
+      "mm",
+      "cm",
+      "inch",
+      "inches",
+      "in"
+    ],
+    "applicable_categories": [
+      "footwear"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract an explicit heel-height measurement or named height category.",
+      "Keep the number and unit together when a measurement is stated.",
+      "Use the shortest phrase that retains the complete stated height category.",
+      "Do not substitute heel shape, shoe type, platform height, or shaft height for heel height.",
+      "Do not estimate heel height from product images or general footwear type.",
+      "Return None when no heel height is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "heel type",
+      "platform height",
+      "shaft height",
+      "shoe type",
+      "silhouette"
+    ]
+  },
+  "quantity": {
+    "canonical_name": "quantity",
+    "definition": "The explicitly stated number of target items, pieces, or units included in the offered product or package.",
+    "aliases": [
+      "item quantity",
+      "pack quantity",
+      "number of items",
+      "count"
+    ],
+    "value_type": "count_or_pack_size",
+    "common_units": [
+      "count",
+      "piece",
+      "pieces",
+      "pack",
+      "set",
+      "pair"
+    ],
+    "applicable_categories": [
+      "all product categories"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract the explicit count together with a pack or unit word when that word is part of the stated quantity.",
+      "Use the shortest phrase that identifies how many target items are included.",
+      "Preserve a bare number when the listing clearly presents that number as the item quantity.",
+      "Do not treat dimensions, capacity, model numbers, available size ranges, or the number of features as quantity.",
+      "Do not calculate a quantity that is not directly stated.",
+      "Return None when no item quantity is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "set size",
+      "capacity",
+      "dimensions",
+      "model number",
+      "number of options"
+    ]
+  },
+  "form": {
+    "canonical_name": "form",
+    "definition": "The explicitly named physical presentation, delivery format, or product form in which the item is supplied.",
+    "aliases": [
+      "product form",
+      "physical form",
+      "format"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "health and personal care",
+      "food and beverage",
+      "household supplies",
+      "general merchandise"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only a physical presentation or delivery format explicitly named in the listing.",
+      "Use the shortest noun phrase that preserves the stated form.",
+      "Preserve singular or plural wording when it is part of the stated value.",
+      "Do not substitute flavor, material, package quantity, product category, or intended use for form.",
+      "Do not infer form from packaging or category alone.",
+      "Return None when no product form is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "product type",
+      "dosage",
+      "quantity",
+      "packaging",
+      "material"
+    ]
+  },
+  "athletic_shoe_style": {
+    "canonical_name": "athletic shoe style",
+    "definition": "The explicitly stated sport, activity, or performance category assigned to athletic footwear.",
+    "aliases": [
+      "athletic footwear style",
+      "sports shoe style",
+      "athletic shoe type"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "athletic footwear"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description",
+      "product brand"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly stated sport, activity, or athletic-footwear category.",
+      "Use the shortest phrase that retains the complete activity or performance category.",
+      "Preserve the listing's wording and meaningful modifiers.",
+      "Do not substitute brand, audience, color, closure, general shoe type, or fashion style for athletic shoe style.",
+      "Do not infer the activity from tread, materials, or appearance.",
+      "Return None when no athletic shoe style is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "shoe type",
+      "style",
+      "intended use",
+      "silhouette",
+      "sport"
+    ]
+  },
+  "weight": {
+    "canonical_name": "weight",
+    "definition": "The explicitly stated mass or weight of the target product or named target component.",
+    "aliases": [
+      "item weight",
+      "product weight",
+      "mass"
+    ],
+    "value_type": "numeric_with_unit",
+    "common_units": [
+      "mg",
+      "g",
+      "gram",
+      "grams",
+      "kg",
+      "kilogram",
+      "kilograms",
+      "oz",
+      "ounce",
+      "ounces",
+      "lb",
+      "lbs",
+      "pound",
+      "pounds"
+    ],
+    "applicable_categories": [
+      "all physical product categories"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract the stated numeric weight together with its unit.",
+      "Keep qualifiers such as approximate only when they are part of the explicit weight phrase.",
+      "Preserve the stated unit and do not convert between units.",
+      "Do not treat shipping weight, package weight, supported load, or capacity as product weight unless the target explicitly refers to it.",
+      "Do not estimate weight from dimensions, quantity, or product category.",
+      "Return None when no target-product weight is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "shipping weight",
+      "package weight",
+      "load capacity",
+      "volume",
+      "dimensions"
+    ]
+  },
+  "neckline": {
+    "canonical_name": "neckline",
+    "definition": "The explicitly named shape, cut, or collar treatment around the neck opening of a garment.",
+    "aliases": [
+      "neck line",
+      "neck style",
+      "garment neckline"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly stated neckline shape, neck opening, or collar treatment used as the neckline.",
+      "Use the shortest phrase that preserves the complete neckline meaning.",
+      "Preserve meaningful wording and hyphenation rather than replacing it with a synonym.",
+      "Do not substitute sleeve style, garment type, closure, or overall silhouette for neckline.",
+      "Do not infer neckline from an image or garment category.",
+      "Return None when no neckline is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "collar style",
+      "closure",
+      "sleeve style",
+      "garment type",
+      "silhouette"
+    ]
+  },
+  "mount_type": {
+    "canonical_name": "mount type",
+    "definition": "The explicitly named mounting, attachment, installation, or support configuration used by the product.",
+    "aliases": [
+      "mounting type",
+      "mounting style",
+      "installation mount"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "electronics",
+      "displays",
+      "optics",
+      "fixtures",
+      "automotive accessories",
+      "tools"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly named mounting or installation configuration.",
+      "Use the shortest phrase that identifies how or where the product mounts.",
+      "Preserve meaningful modifiers that distinguish the mount configuration.",
+      "Do not substitute compatible device, location of use, mounting hardware, dimensions, or installation instructions for mount type.",
+      "Do not infer mount type merely because mounting hardware is included.",
+      "Return None when no mount type is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "installation location",
+      "mounting hardware",
+      "compatible device",
+      "stand type",
+      "attachment method"
+    ]
+  },
+  "maximum_ram": {
+    "canonical_name": "maximum ram",
+    "definition": "The greatest amount of random-access memory that the product explicitly supports or can address.",
+    "aliases": [
+      "max ram",
+      "maximum memory",
+      "maximum ram capacity",
+      "max memory capacity"
+    ],
+    "value_type": "numeric_with_unit",
+    "common_units": [
+      "MB",
+      "GB",
+      "TB"
+    ],
+    "applicable_categories": [
+      "computers",
+      "motherboards",
+      "servers",
+      "network devices",
+      "computer components"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract the explicit maximum supported memory amount together with its unit.",
+      "Preserve the stated number and unit without converting capacity units.",
+      "Use a range only when the listing explicitly gives the maximum as a range.",
+      "Do not substitute installed RAM, included memory, storage capacity, per-slot capacity, memory speed, or number of slots for maximum RAM.",
+      "Do not calculate a maximum from slot count and module size unless the maximum is explicitly stated.",
+      "Return None when no maximum supported RAM is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "installed ram",
+      "storage capacity",
+      "memory speed",
+      "ram per slot",
+      "number of memory slots"
+    ]
+  },
+  "fan_compatibility": {
+    "canonical_name": "fan compatibility",
+    "definition": "The explicitly stated fan size, form factor, count, or configuration that the product supports or accepts.",
+    "aliases": [
+      "compatible fan",
+      "fan support",
+      "supported fan size",
+      "fan size compatibility"
+    ],
+    "value_type": "categorical_or_measurement_list",
+    "common_units": [
+      "mm",
+      "cm",
+      "inch",
+      "inches",
+      "in"
+    ],
+    "applicable_categories": [
+      "computer cases",
+      "radiators",
+      "cooling components",
+      "electronics enclosures"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only fan sizes, form factors, counts, or configurations explicitly described as supported or compatible.",
+      "Keep each measurement with its unit and retain an explicitly stated list of supported options.",
+      "Use the shortest phrase that preserves the full compatibility claim.",
+      "Do not substitute included fans, installed fans, radiator dimensions, airflow, connector type, or cooling performance for fan compatibility.",
+      "Do not infer compatibility from case dimensions or mounting-hole appearance.",
+      "Return None when no fan compatibility is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "included fans",
+      "radiator compatibility",
+      "fan connector",
+      "airflow",
+      "case dimensions"
+    ]
+  },
+  "power": {
+    "canonical_name": "power",
+    "definition": "The explicitly stated rate of energy use, delivery, or mechanical output identified as the product's power rating.",
+    "aliases": [
+      "power rating",
+      "rated power",
+      "wattage"
+    ],
+    "value_type": "numeric_with_unit",
+    "common_units": [
+      "mW",
+      "W",
+      "watt",
+      "watts",
+      "kW",
+      "kilowatt",
+      "kilowatts",
+      "hp",
+      "horsepower"
+    ],
+    "applicable_categories": [
+      "electronics",
+      "appliances",
+      "lighting",
+      "motors",
+      "tools",
+      "power equipment"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract the explicit power rating together with its unit.",
+      "Preserve whether the listing states input, output, nominal, or maximum power when that qualifier is part of the target phrase.",
+      "Preserve the stated unit without converting it.",
+      "Do not substitute voltage, current, energy capacity, battery capacity, power-source type, or power-cord information for power.",
+      "When several component power values are stated, select one only when the listing clearly identifies it as the target product's power.",
+      "Return None when no product power rating is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "voltage",
+      "current",
+      "energy capacity",
+      "power output",
+      "power source"
+    ]
+  },
+  "bit_type": {
+    "canonical_name": "bit type",
+    "definition": "The explicitly named category, profile, or working-end style of a tool bit supplied by or supported by the product.",
+    "aliases": [
+      "tool bit type",
+      "driver bit type",
+      "bit style",
+      "bit profile"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "hand tools",
+      "power-tool accessories",
+      "drill bits",
+      "driver bits",
+      "routers"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly named bit category, profile, or working-end style.",
+      "Use the shortest phrase that preserves the complete bit-type meaning.",
+      "Preserve identifiers when they are part of the stated bit type.",
+      "Do not substitute bit size, shank size, material, coating, quantity, compatible tool, or brand for bit type.",
+      "Do not infer bit type from the fastener or task unless the listing names it.",
+      "Return None when no bit type is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "bit size",
+      "shank type",
+      "material",
+      "coating",
+      "compatible fastener"
+    ]
+  },
+  "riding_mower_type": {
+    "canonical_name": "riding mower type",
+    "definition": "The explicitly named product-class subtype or drive configuration of a ride-on lawn mower.",
+    "aliases": [
+      "ride-on mower type",
+      "rider mower type",
+      "lawn tractor type"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "riding lawn mowers",
+      "lawn tractors",
+      "ride-on outdoor power equipment"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly stated riding-mower subtype or drive configuration.",
+      "Use the shortest phrase that preserves the complete mower-type meaning.",
+      "Preserve meaningful modifiers that distinguish the stated subtype.",
+      "Do not substitute cutting width, engine power, transmission, deck type, fuel type, brand, or model for riding mower type.",
+      "Do not infer mower type from dimensions or operating features alone.",
+      "Return None when no riding mower type is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "walk-behind mower type",
+      "transmission type",
+      "deck type",
+      "engine type",
+      "cutting width"
+    ]
+  },
+  "key_action": {
+    "canonical_name": "key action",
+    "definition": "The explicitly named mechanical response, weighting, or action mechanism of keys on a musical keyboard instrument or controller.",
+    "aliases": [
+      "keyboard action",
+      "key weighting",
+      "key mechanism",
+      "action type"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "digital pianos",
+      "electronic keyboards",
+      "keyboard controllers",
+      "organs"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only an explicitly stated key-action mechanism, response, or weighting category.",
+      "Use the shortest phrase that preserves the complete action description.",
+      "Preserve meaningful modifiers that distinguish the stated key action.",
+      "Do not substitute key count, key size, touch sensitivity, aftertouch, velocity levels, switch type, or keyboard type for key action unless the listing explicitly identifies it as the action.",
+      "Do not infer key action from instrument price, model, or intended skill level.",
+      "Return None when no key action is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "key count",
+      "touch sensitivity",
+      "aftertouch",
+      "key size",
+      "switch type"
     ]
   }
 }
