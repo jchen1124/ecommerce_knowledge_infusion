@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and caches
+data/raw/
+data/cache/
+.cache/
+
+# Model artifacts
+models/
+checkpoints/
+*.safetensors
+*.bin
+
+# Generated outputs
+results/raw_predictions/
+
+PROJECT_CONTEXT.md
+
