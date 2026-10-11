@@ -6,6 +6,8 @@ from datasets import load_dataset
 
 
 SAMPLES_PER_GROUP = 5
+# These are the two settings recommended by the ECInstruct dataset card for the
+# main in-domain and out-of-domain experiments.
 TARGET_SETTINGS = {
     "IND_Diverse_Instruction",
     "OOD_Diverse_Instruction",
@@ -23,6 +25,8 @@ def get_inspection_group(row):
 
     split = str(row["split"]).strip().lower()
 
+    # Hugging Face exposes one outer "train" split. The real experimental split
+    # is stored inside each row, and "val" is the dataset's validation label.
     if setting == "IND_Diverse_Instruction":
         if split == "train":
             return "train"
@@ -49,6 +53,8 @@ records_by_group = {
     "test_ood": [],
 }
 
+# Make one streaming pass and stop as soon as every inspection group is full.
+# This avoids downloading or retaining the entire 263k-row Hub dataset.
 for record in dataset:
     group = get_inspection_group(record)
     if group is None or len(records_by_group[group]) >= SAMPLES_PER_GROUP:
@@ -73,6 +79,7 @@ if missing_groups:
         f"Counts found: {missing_groups}"
     )
 
+# Keep a stable group order in the generated JSONL file.
 records = [
     record
     for group_records in records_by_group.values()

@@ -1,0 +1,63 @@
+{
+  "generated_at_utc": "2026-10-11T16:59:35.557891+00:00",
+  "source_path": "data/processed/ave_validation.jsonl",
+  "source_sha256": "96e49dc000707f78d6b0eebc06792d49ad5836908801d6ea4556bdd89b19888f",
+  "output_path": "data/processed/ave_smoke_validation.jsonl",
+  "output_sha256": "799a5810c84f43df8a784c670ddf504d308c2f2ab581da4b77fab0e338c17cbf",
+  "selection_seed": 42,
+  "selection_method": "For each target attribute, select the five lowest SHA-256 ranks of seed + attribute + stable record ID",
+  "samples_per_attribute": 5,
+  "total_records": 25,
+  "attributes": {
+    "type": {
+      "available_validation_records": 49,
+      "selected_record_ids": [
+        "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+        "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+        "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+        "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+        "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6"
+      ]
+    },
+    "style": {
+      "available_validation_records": 12,
+      "selected_record_ids": [
+        "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+        "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+        "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+        "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+        "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b"
+      ]
+    },
+    "silhouette": {
+      "available_validation_records": 9,
+      "selected_record_ids": [
+        "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+        "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+        "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+        "631dee626393322e7d69d43f48f19359467f4fc32211e017c1957fcac7dc7e95",
+        "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29"
+      ]
+    },
+    "material": {
+      "available_validation_records": 9,
+      "selected_record_ids": [
+        "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+        "834481dd8679ff0d9c877e5c664ad9700db4623268fc064c6d58deb3cfb80758",
+        "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+        "5477ed5cd9999f8242f9fee9bfb8830fdcef28d3910073e222098a262128b06c",
+        "5e57d6995a60475d18a5f015919d49461a6e968dd58a94f8774df8de2ac8ef17"
+      ]
+    },
+    "pattern": {
+      "available_validation_records": 5,
+      "selected_record_ids": [
+        "bc8071ec6352fa6a2758cfd6509b39829235d194820726c73416ac5e26e5cd18",
+        "62b9d361d5bf7a11d5e0ae500bc0b0fc698e739dadf2ae76d08e194dce50b628",
+        "7841a2ad938369720f667748a2ff2e3065a644f4e91b53dbae8a67817170d4f4",
+        "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+        "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2"
+      ]
+    }
+  }
+}

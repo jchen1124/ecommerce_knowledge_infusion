@@ -5,3 +5,8 @@ scikit-learn
 tqdm
 matplotlib
 seaborn
+
+# Local Hugging Face model inference
+torch==2.14.1
+transformers==5.19.0
+accelerate==1.15.0

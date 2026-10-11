@@ -24,6 +24,8 @@ from audit_ecinstruct import (
 
 
 RANDOM_SEED = 42
+# These sizes come from the project plan and deliberately leave the remainder of
+# each official split unused for the first experiment.
 TARGET_SIZES = {
     "train": 1_000,
     "validation": 200,
@@ -63,6 +65,8 @@ def stable_record_id(source_row_index, row):
             "output",
         )
     }
+    # Including the source index makes identical-looking rows distinguishable;
+    # including their contents makes accidental source changes detectable.
     payload = (
         f"{DATASET_REVISION}:{source_row_index}:"
         f"{canonical_json(identifying_fields)}"
@@ -82,6 +86,8 @@ def input_fingerprint(row):
 
 def selection_rank(group, record_id):
     """Return a deterministic pseudo-random rank controlled by RANDOM_SEED."""
+    # Hash ranking is independent of Python's process-specific hash behavior and
+    # therefore produces the same subset on every machine.
     payload = f"{RANDOM_SEED}:{group}:{record_id}"
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
@@ -121,6 +127,7 @@ def summarize_records(records):
 
 
 def write_jsonl(path, records):
+    """Write atomically so an interrupted run cannot leave a partial dataset."""
     temporary_path = path.with_suffix(path.suffix + ".tmp")
     with temporary_path.open("w", encoding="utf-8") as file:
         for record in records:
@@ -206,6 +213,8 @@ def main():
 
     candidates = {group: [] for group in TARGET_SIZES}
 
+    # Retain only the four official AVE groups. Other tasks and analysis settings
+    # are never eligible for the experiment subsets.
     for source_row_index, row in enumerate(dataset):
         if row.get("task") != TASK or row.get("setting") not in TARGET_SETTINGS:
             continue
@@ -232,6 +241,8 @@ def main():
                 f"{len(candidates[group])} are available"
             )
 
+        # Selecting the smallest seeded hashes is equivalent to a reproducible
+        # random sample without relying on input iteration order.
         ranked = sorted(
             candidates[group],
             key=lambda item: selection_rank(group, item["record_id"]),
@@ -250,6 +261,8 @@ def main():
     if duplicate_record_id_count:
         raise RuntimeError("Selected subsets contain duplicate record IDs")
 
+    # Record IDs include split metadata, so use input-only fingerprints for the
+    # stronger leakage check across train, validation, IND test, and OOD test.
     input_fingerprints = {
         group: {item["input_fingerprint"] for item in group_items}
         for group, group_items in selected.items()
@@ -272,6 +285,7 @@ def main():
     SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
 
     subset_manifest = {}
+    # Add provenance fields to each saved row while preserving the source fields.
     for group, selected_items in selected.items():
         output_records = [
             {

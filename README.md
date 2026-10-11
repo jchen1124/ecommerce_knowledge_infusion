@@ -15,3 +15,34 @@ See `PROJECT_CONTEXT.md` for the current research scope, dataset plan, evaluatio
 
 Load ECInstruct, filter to `Attribute_Value_Extraction`, inspect the available splits, and generate a reproducible data audit before starting model training.
 
+## Current preliminary pipeline
+
+The repository now contains:
+
+- A full AVE data audit in `results/data_audit.md`
+- Fixed train, validation, IND test, and OOD test subsets in `data/processed/`
+- Five initial entries in `knowledge/attribute_guide.json`
+- A balanced 25-record validation smoke set with five examples each for `type`, `style`, `silhouette`, `material`, and `pattern`
+- Prompt builders for baseline, whole-guide, shallow, and semi-deep conditions
+- A strict JSON output parser, deterministic model runner, and evaluation code
+
+Regenerate the validation smoke set:
+
+```bash
+python scripts/prepare_smoke_set.py
+```
+
+After installing the model dependencies, run the zero-shot baseline with Qwen:
+
+```bash
+python -m src.model_runner --condition baseline
+```
+
+Evaluate the saved predictions:
+
+```bash
+python -m src.evaluate \
+  --predictions results/raw_predictions/baseline_smoke.jsonl
+```
+
+The IND and OOD test subsets are evaluation-only and should remain untouched until the guide, prompts, parser, and retrieval rules are frozen.

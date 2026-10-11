@@ -10,6 +10,8 @@ from datasets import load_dataset
 
 
 DATASET_NAME = "NingLab/ECInstruct"
+# Pinning the Hub commit prevents a later upstream update from silently changing
+# the audit or the records available for sampling.
 DATASET_REVISION = "dcaccf511df38f9524cedd3567c2fe2559f794c3"
 HF_SPLIT = "train"
 TASK = "Attribute_Value_Extraction"
@@ -21,6 +23,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 JSON_OUTPUT = PROJECT_ROOT / "results" / "data_audit.json"
 MARKDOWN_OUTPUT = PROJECT_ROOT / "results" / "data_audit.md"
 
+# ECInstruct encodes missing values as the string "None". We also recognize JSON
+# null and an empty string so the audit does not depend on one serialization.
 GROUP_NAMES = ("train", "validation", "test_ind", "test_ood")
 MISSING_STRINGS = {"", "none", "null"}
 
@@ -30,6 +34,8 @@ def inspection_group(row):
     setting = row.get("setting")
     split = str(row.get("split", "")).strip().lower()
 
+    # IND supplies training, validation, and in-domain test data. OOD contributes
+    # only the held-out OOD test group used by this project.
     if setting == IND_SETTING:
         if split == "train":
             return "train"
@@ -63,6 +69,7 @@ def normalize_attributes(value):
     else:
         return []
 
+    # Casefolding lets differently capitalized labels count as one attribute.
     return [
         str(attribute).strip().casefold()
         for attribute in values
@@ -96,6 +103,7 @@ def rounded_rate(numerator, denominator):
 
 
 def summarize_group(stats):
+    """Convert running counters into JSON-serializable audit metrics."""
     record_count = stats["record_count"]
     answer_count = stats["answer_value_count"]
     attribute_counts = stats["target_attribute_counts"]
@@ -243,6 +251,8 @@ def main():
     group_stats = {group: new_group_stats() for group in GROUP_NAMES}
     excluded_pairs = Counter()
 
+    # Streaming keeps disk usage small. Only counters and attribute frequencies
+    # remain in memory while all matching AVE rows are inspected.
     for row in dataset:
         if row.get("task") != TASK or row.get("setting") not in TARGET_SETTINGS:
             continue
@@ -255,6 +265,8 @@ def main():
         stats = group_stats[group]
         stats["record_count"] += 1
 
+        # Character length and whitespace-token length are inexpensive, model-
+        # independent proxies for input size. They are not Qwen token counts.
         input_text = row.get("input", "")
         input_text = input_text if isinstance(input_text, str) else json.dumps(input_text)
         stats["input_characters"] += len(input_text)
@@ -280,11 +292,15 @@ def main():
             stats["answer_value_count"] += len(output_values)
             missing_values = sum(is_missing_value(value) for value in output_values)
             stats["missing_answer_value_count"] += missing_values
+            # A record is missing only when every accepted gold extraction says
+            # no value. One missing alternative must not override a real value.
             if output_values and missing_values == len(output_values):
                 stats["records_with_missing_value"] += 1
         except (json.JSONDecodeError, TypeError, ValueError):
             stats["output_parse_errors"] += 1
 
+    # Combine group-level counters after the pass so the same definitions are
+    # used for both per-group and overall results.
     overall_stats = new_group_stats()
     for stats in group_stats.values():
         for numeric_field in (
