@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from src.evaluate import evaluate_file
+from src.model_runner import DEFAULT_MODEL, DEFAULT_MODEL_REVISION
 from src.output_parser import parse_prediction, safe_parse_prediction
 from src.prompts import build_messages, load_guide, retrieve_guide_entry
 
@@ -56,6 +57,13 @@ class PromptTests(unittest.TestCase):
         self.assertIn('"expected_type"', prompt)
         self.assertIn('"normalization_rule"', prompt)
         self.assertIn('"raw_value"', prompt)
+
+    def test_preliminary_model_is_pinned(self):
+        self.assertEqual(DEFAULT_MODEL, "Qwen/Qwen2.5-1.5B-Instruct")
+        self.assertEqual(
+            DEFAULT_MODEL_REVISION,
+            "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        )
 
 
 class OutputParserTests(unittest.TestCase):

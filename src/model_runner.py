@@ -15,6 +15,8 @@ from src.prompts import (
 
 
 DEFAULT_MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
+# Immutable Hugging Face commit resolved before the preliminary experiment.
+DEFAULT_MODEL_REVISION = "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
 DEFAULT_INPUT = Path("data/processed/ave_smoke_validation.jsonl")
 DEFAULT_GUIDE = Path("knowledge/attribute_guide.json")
 
@@ -34,7 +36,7 @@ def load_model_and_tokenizer(model_name, revision=None):
     model = AutoModelForCausalLM.from_pretrained(
         model_name,
         revision=revision,
-        torch_dtype="auto",
+        dtype="auto",
         device_map="auto",
     )
     model.eval()
@@ -166,7 +168,7 @@ def parse_args():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--guide", type=Path, default=DEFAULT_GUIDE)
     parser.add_argument("--model", default=DEFAULT_MODEL)
-    parser.add_argument("--model-revision")
+    parser.add_argument("--model-revision", default=DEFAULT_MODEL_REVISION)
     parser.add_argument("--max-new-tokens", type=int, default=160)
     parser.add_argument("--limit", type=int)
     return parser.parse_args()

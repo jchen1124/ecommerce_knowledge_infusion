@@ -38,6 +38,10 @@ After installing the model dependencies, run the zero-shot baseline with Qwen:
 python -m src.model_runner --condition baseline
 ```
 
+The runner pins `Qwen/Qwen2.5-1.5B-Instruct` to immutable Hugging Face revision
+`989aa7980e4cf806f80c7fef2b1adb7bc71aa306` so all four conditions use the
+same checkpoint.
+
 Evaluate the saved predictions:
 
 ```bash
