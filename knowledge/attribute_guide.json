@@ -1,0 +1,186 @@
+{
+  "type": {
+    "canonical_name": "type",
+    "definition": "The explicit kind or class of product named in the listing.",
+    "aliases": [
+      "product type",
+      "item type",
+      "product kind"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "all product categories"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only a product kind that is explicitly stated in the listing.",
+      "Use the shortest noun phrase that still identifies the stated product kind.",
+      "Normalize case and surrounding whitespace, but do not replace the stated term with an inferred synonym.",
+      "Do not include brand names, model numbers, sizes, colors, materials, or marketing language unless they are part of the product-kind phrase.",
+      "Preserve singular or plural wording when it is relevant to the stated value.",
+      "Return None when no product type is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "style",
+      "silhouette",
+      "material",
+      "intended use"
+    ]
+  },
+  "style": {
+    "canonical_name": "style",
+    "definition": "An explicit aesthetic, design treatment, construction style, or recognized form-factor style assigned to the product.",
+    "aliases": [
+      "product style",
+      "design style",
+      "styling"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel",
+      "footwear",
+      "accessories",
+      "jewelry",
+      "home and garden",
+      "general merchandise"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Require an explicit style term or phrase in the listing; do not infer style from an image, brand, audience, or product category alone.",
+      "Keep meaningful modifiers that distinguish the stated style.",
+      "Normalize case, surrounding whitespace, and repeated internal whitespace.",
+      "Preserve the listing's wording rather than converting it to a broader product type.",
+      "Do not treat a material, color, pattern, occasion, or silhouette as style unless the listing explicitly presents it as the style value.",
+      "Return None when no style is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "type",
+      "silhouette",
+      "pattern",
+      "special occasion",
+      "material"
+    ]
+  },
+  "silhouette": {
+    "canonical_name": "silhouette",
+    "definition": "The named overall outline, cut, profile, or shape category of a wearable item or accessory.",
+    "aliases": [
+      "product silhouette",
+      "garment silhouette",
+      "overall profile"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel",
+      "footwear",
+      "jewelry",
+      "eyewear",
+      "fashion accessories"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract a silhouette only when the listing explicitly names an outline, cut, profile, or recognized silhouette category.",
+      "Keep a modifier when it is necessary to distinguish the stated silhouette.",
+      "Normalize case and surrounding whitespace while preserving the stated wording.",
+      "Do not infer silhouette from dimensions, gender, product images, or category membership.",
+      "Do not substitute a heel height, toe style, neckline, closure, or generic product type for the silhouette.",
+      "Return None when no silhouette is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "style",
+      "shape",
+      "type",
+      "heel height",
+      "toe style",
+      "neckline"
+    ]
+  },
+  "material": {
+    "canonical_name": "material",
+    "definition": "The physical substance or substances from which the product or a named product component is made.",
+    "aliases": [
+      "construction material",
+      "fabric",
+      "composition"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "all physical product categories"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract only materials explicitly stated in the listing.",
+      "Keep a material modifier when it changes the substance, such as stainless steel rather than steel.",
+      "Normalize case and surrounding whitespace without replacing the stated material with an inferred synonym.",
+      "When several materials are explicitly stated for the target product, retain each supported material rather than choosing one without evidence.",
+      "Do not treat color, finish, coating, texture, appearance, or packaging material as the product material unless the listing explicitly identifies it that way.",
+      "Return None when no product material is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "finish",
+      "color",
+      "texture",
+      "pattern",
+      "packaging material"
+    ]
+  },
+  "pattern": {
+    "canonical_name": "pattern",
+    "definition": "The explicit repeated motif, print, arrangement, or surface design applied to the product.",
+    "aliases": [
+      "print",
+      "design pattern",
+      "surface pattern"
+    ],
+    "value_type": "categorical_text",
+    "common_units": [],
+    "applicable_categories": [
+      "apparel",
+      "footwear",
+      "textiles",
+      "accessories",
+      "home decor",
+      "stationery"
+    ],
+    "evidence_sources": [
+      "product title",
+      "product feature",
+      "product description"
+    ],
+    "normalization_rules": [
+      "Extract a pattern only when a pattern, print, motif, or repeated surface design is explicitly stated.",
+      "Keep modifiers needed to identify the pattern phrase.",
+      "Normalize case and surrounding whitespace while preserving the listing's stated term.",
+      "Do not infer a pattern from color alone, and do not treat a generic logo, character, scene, or one-time graphic as a repeated pattern without explicit evidence.",
+      "Do not convert a material, texture, style, or product type into a pattern value.",
+      "Return None when no pattern is explicitly supported by the provided fields."
+    ],
+    "commonly_confused_with": [
+      "color",
+      "texture",
+      "graphic theme",
+      "style",
+      "material"
+    ]
+  }
+}
