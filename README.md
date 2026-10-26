@@ -11,6 +11,31 @@ The planned comparison uses one fixed model across four conditions:
 
 See `PROJECT_CONTEXT.md` for the current research scope, dataset plan, evaluation metrics, and midterm goals.
 
+## Experiment pipeline
+
+```mermaid
+flowchart TD
+    A["Pinned ECInstruct AVE data"] --> B["Fixed evaluation sets<br/>276 IND records · 500 OOD records"]
+    B --> C{"Run each record in four conditions"}
+    C --> D["Baseline<br/>Product fields only"]
+    C --> E["Whole guide<br/>All 20 entries"]
+    C --> F["Shallow<br/>Matching entry"]
+    C --> G["Semi-deep<br/>Matching entry + structured extraction"]
+    K["Attribute guide"] --> E
+    K --> F
+    K --> G
+    D --> M["Same pinned Qwen model<br/>Greedy decoding"]
+    E --> M
+    F --> M
+    G --> M
+    M --> P["Save raw response and parsed JSON"]
+    P --> S["Score predictions against accepted answers"]
+    B -. "Gold answers used only for scoring" .-> S
+    S --> R["Compare IND and OOD results<br/>Overall, per attribute, and macro averages"]
+```
+
+Each condition runs on the same records within a split, producing eight final runs: four for IND and four for OOD. Only the prompt and the knowledge it includes change between conditions.
+
 ## First milestone
 
 Load ECInstruct, filter to `Attribute_Value_Extraction`, inspect the available splits, and generate a reproducible data audit before starting model training.
