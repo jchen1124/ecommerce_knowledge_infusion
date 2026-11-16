@@ -1,0 +1,313 @@
+{
+  "prediction_file": "results/raw_predictions/semi_deep_smoke.jsonl",
+  "condition": "semi_deep",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "overall": {
+    "count": 25,
+    "valid_json_rate": 1.0,
+    "normalized_exact_match": 0.12,
+    "token_f1": 0.443429,
+    "source_accuracy": 0.68,
+    "joint_value_source_accuracy": 0.04,
+    "missing_value_detection_accuracy": 0.8
+  },
+  "by_attribute": {
+    "material": {
+      "count": 5,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.2,
+      "token_f1": 0.613333,
+      "source_accuracy": 1.0,
+      "joint_value_source_accuracy": 0.2,
+      "missing_value_detection_accuracy": 1.0
+    },
+    "pattern": {
+      "count": 5,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.2,
+      "token_f1": 0.76,
+      "source_accuracy": 0.8,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 1.0
+    },
+    "silhouette": {
+      "count": 5,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.0,
+      "source_accuracy": 0.4,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.4
+    },
+    "style": {
+      "count": 5,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.2,
+      "token_f1": 0.297143,
+      "source_accuracy": 0.4,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.6
+    },
+    "type": {
+      "count": 5,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.546667,
+      "source_accuracy": 0.8,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 1.0
+    }
+  },
+  "records": [
+    {
+      "record_id": "424062190ee9510bb5933df3fb1e6ed06a7198a7e313f2c8fb0ced27af8ddec6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "656c6031b78fc5445b8900276ae33a13a72da3b474631a44f867136e93b7472c",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b6479f08e8bcf953f291aa6024dc87192e6cd26cfa87692389ad3acf91cbb8cf",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c55dcd5922be1a36b9a152143819aab7e7759b9170893acf4f13dda45cc7fba8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d154944f77b9e8984c9627dac884af0ae05761952dbeb12d70e6f912344d80d8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2d823ca7dc179e9dc1745d3ff720f1b3be59a18855f528fb324e8f556a12cb76",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "50eba6f089c2b95f0426c1704a2ee6e66045ddc0186a8cb0aefa74d063fbfdc1",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "733d6d207e8a19e728d027c26db813f3c01ef0ee5169ddced27d9f74bcabe9c8",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "85f5549fe98a7062b3897804eb49206e17bee9e21413269e426ab8881e7f057b",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.19999999999999998,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9b4c9163179c535adc93039e2d131c6aa8895ce0b8b58a4bec20afe6014049da",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0ba5fe3a163ada34d699eff8060f77c1940eb6dc1696b2cda54c470bf8302a29",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "42bde5e55e044a749301825e0fd76acee5f3a94129c4a13baf83d56b22aaae2b",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "631dee626393322e7d69d43f48f19359467f4fc32211e017c1957fcac7dc7e95",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "70fe56ce43a2895f9884df9f25ba6b472c49ba7780edfd3848ed8777b2312c84",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c38fee7d5b7e51383f8045418cd2a80b8b755374b858e402fd1e4611bf936ea4",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5477ed5cd9999f8242f9fee9bfb8830fdcef28d3910073e222098a262128b06c",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "59169150c2da8fee3a1cb16c5719f6f995e54892334d0a1112a3e1ffac337f6f",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5e57d6995a60475d18a5f015919d49461a6e968dd58a94f8774df8de2ac8ef17",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "834481dd8679ff0d9c877e5c664ad9700db4623268fc064c6d58deb3cfb80758",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b0287df1c1676be78b3ecab3d141d2b71b92977e9d2c10c45a4b6d33b3b9c705",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "62b9d361d5bf7a11d5e0ae500bc0b0fc698e739dadf2ae76d08e194dce50b628",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7841a2ad938369720f667748a2ff2e3065a644f4e91b53dbae8a67817170d4f4",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "965a4b84aaec50ccafb71d3d305e9103722d5f983e059aed70261f1d933804d2",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc8071ec6352fa6a2758cfd6509b39829235d194820726c73416ac5e26e5cd18",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d0ae3983a3189b4ef246e2c73c4f09ee7411cd6dcb279f77afa18a966d5b2f65",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    }
+  ]
+}

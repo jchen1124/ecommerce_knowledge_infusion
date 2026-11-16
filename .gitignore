@@ -20,7 +20,7 @@ checkpoints/
 *.bin
 
 # Generated outputs
-results/raw_predictions/
+# results/raw_predictions/
 
 PROJECT_CONTEXT.md
 
