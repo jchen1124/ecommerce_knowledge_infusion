@@ -10,7 +10,11 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.model_runner import DEFAULT_MODEL, DEFAULT_MODEL_REVISION  # noqa: E402
+from src.model_runner import (  # noqa: E402
+    CUDA_MODEL_DTYPE,
+    DEFAULT_MODEL,
+    DEFAULT_MODEL_REVISION,
+)
 from src.prompts import CONDITIONS  # noqa: E402
 
 
@@ -69,6 +73,7 @@ def main():
         "model": {
             "name": DEFAULT_MODEL,
             "revision": DEFAULT_MODEL_REVISION,
+            "cuda_dtype": CUDA_MODEL_DTYPE,
         },
         "conditions": list(CONDITIONS),
         "generation": {

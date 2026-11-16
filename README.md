@@ -66,6 +66,9 @@ python -m src.model_runner --condition baseline
 The runner pins `Qwen/Qwen2.5-1.5B-Instruct` to immutable Hugging Face revision
 `989aa7980e4cf806f80c7fef2b1adb7bc71aa306` so all four conditions use the
 same checkpoint.
+On CUDA GPUs, the runner loads this checkpoint in FP16 so the RTX 2080 Ti and
+L40S allocations use the same numeric precision. Each saved prediction records
+the actual model dtype and device.
 
 Evaluate the saved predictions:
 
@@ -111,3 +114,16 @@ python -m src.evaluate \
 ```
 
 Repeat that command for `whole_guide`, `shallow`, and `semi_deep`, and then repeat all four conditions with `ave_final_ood.jsonl`. Every condition within a split must use the same frozen file. Report both overall metrics and `macro_over_attributes`, because the OOD attribute frequencies are imbalanced.
+
+On UMBC chip, submit one persistent GPU job per split and condition from the
+project root (after creating `logs/`):
+
+```bash
+mkdir -p logs
+sbatch scripts/run_chip_final.sbatch ind baseline
+```
+
+The script checks the frozen file hashes and FP16 setting, writes predictions
+and metrics under `results/raw_predictions/`, and saves a Slurm log under
+`logs/`. Repeat with the other three conditions and with `ood` after the first
+job is verified. Submitted jobs continue after the SSH session disconnects.

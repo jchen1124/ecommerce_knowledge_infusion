@@ -17,6 +17,7 @@ from src.prompts import (
 DEFAULT_MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
 # Immutable Hugging Face commit resolved before the preliminary experiment.
 DEFAULT_MODEL_REVISION = "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+CUDA_MODEL_DTYPE = "float16"
 DEFAULT_INPUT = Path("data/processed/ave_smoke_validation.jsonl")
 DEFAULT_GUIDE = Path("knowledge/attribute_guide.json")
 
@@ -26,6 +27,7 @@ def load_model_and_tokenizer(model_name, revision=None):
     # Lazy imports let prompt, parser, and evaluation tests run before the larger
     # model dependencies are installed.
     try:
+        import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
     except ImportError as error:
         raise RuntimeError(
@@ -33,10 +35,13 @@ def load_model_and_tokenizer(model_name, revision=None):
         ) from error
 
     tokenizer = AutoTokenizer.from_pretrained(model_name, revision=revision)
+    # Use the same GPU precision for every condition and GPU allocation. The
+    # RTX 2080 Ti lacks native BF16 support, while FP16 works on it and L40S.
+    model_dtype = getattr(torch, CUDA_MODEL_DTYPE) if torch.cuda.is_available() else "auto"
     model = AutoModelForCausalLM.from_pretrained(
         model_name,
         revision=revision,
-        dtype="auto",
+        dtype=model_dtype,
         device_map="auto",
     )
     model.eval()
@@ -134,6 +139,8 @@ def run(args):
                 "condition": args.condition,
                 "model": args.model,
                 "model_revision": args.model_revision,
+                "model_dtype": str(model.dtype),
+                "model_device": str(model.device),
                 "target_attribute": target_attribute,
                 "prompt_messages": messages,
                 "raw_response": response,

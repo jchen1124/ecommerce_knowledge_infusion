@@ -1,9 +1,10 @@
 {
   "status": "frozen",
-  "frozen_at_utc": "2026-10-11T22:31:03.833587+00:00",
+  "frozen_at_utc": "2026-11-16T20:07:24.811176+00:00",
   "model": {
     "name": "Qwen/Qwen2.5-1.5B-Instruct",
-    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "cuda_dtype": "float16"
   },
   "conditions": [
     "baseline",
@@ -61,7 +62,7 @@
     "knowledge/final_attribute_selection.json": "4e21abc1722cad0addded9fd6b9f47f174c17aa2f26ecd5f31d1d7890117dd9e",
     "src/prompts.py": "8f4dca1f96171d84e976084d38fee85e371373e28b0467fdfec94aad7151bf3b",
     "src/output_parser.py": "704e68fc172017004412a8cf317afa460383856bf5bda919727f6157199bed0e",
-    "src/model_runner.py": "f2f7e1045b1361227533374b5ecab94912bf2aaf97d6617fe89c5ddfc71469ed",
+    "src/model_runner.py": "56e34da7bec22cb50a2dfb1bb7e5f53eaa0f9c722a6e22308f7a599e6800c68e",
     "src/evaluate.py": "72cdde12a3979c9cc687a398e209fc87d0d8aedec93730b5cd789c65004d3957",
     "data/processed/ave_final_ind.jsonl": "b1749964f96ee39b32737f2e8b4abdb3165ccfefde981947c15b7bad4a27a06b",
     "data/processed/ave_final_ood.jsonl": "258ea0343e5ed3bcc421e0698cad738bdac97ff74a9171f2479f734595d1b360",
