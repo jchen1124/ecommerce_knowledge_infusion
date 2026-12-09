@@ -1,0 +1,5090 @@
+{
+  "prediction_file": "results/raw_predictions/final_ood_shallow.jsonl",
+  "condition": "shallow",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "overall": {
+    "count": 500,
+    "valid_json_rate": 1.0,
+    "normalized_exact_match": 0.176,
+    "token_f1": 0.296755,
+    "source_accuracy": 0.546,
+    "joint_value_source_accuracy": 0.102,
+    "missing_value_detection_accuracy": 0.754
+  },
+  "macro_over_attributes": {
+    "attribute_count": 7,
+    "valid_json_rate": 1.0,
+    "normalized_exact_match": 0.20019,
+    "token_f1": 0.291147,
+    "source_accuracy": 0.35968,
+    "joint_value_source_accuracy": 0.060103,
+    "missing_value_detection_accuracy": 0.551418
+  },
+  "by_attribute": {
+    "bit type": {
+      "count": 16,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.25,
+      "token_f1": 0.371936,
+      "source_accuracy": 0.5,
+      "joint_value_source_accuracy": 0.125,
+      "missing_value_detection_accuracy": 0.5625
+    },
+    "fan compatibility": {
+      "count": 34,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.029412,
+      "token_f1": 0.049625,
+      "source_accuracy": 0.558824,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.823529
+    },
+    "key action": {
+      "count": 7,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.195918,
+      "source_accuracy": 0.285714,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.285714
+    },
+    "maximum ram": {
+      "count": 37,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.27027,
+      "token_f1": 0.27027,
+      "source_accuracy": 0.027027,
+      "joint_value_source_accuracy": 0.027027,
+      "missing_value_detection_accuracy": 0.297297
+    },
+    "mount type": {
+      "count": 365,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.147945,
+      "token_f1": 0.295254,
+      "source_accuracy": 0.635616,
+      "joint_value_source_accuracy": 0.120548,
+      "missing_value_detection_accuracy": 0.827397
+    },
+    "power": {
+      "count": 27,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.703704,
+      "token_f1": 0.740741,
+      "source_accuracy": 0.296296,
+      "joint_value_source_accuracy": 0.148148,
+      "missing_value_detection_accuracy": 0.777778
+    },
+    "riding mower type": {
+      "count": 14,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.114286,
+      "source_accuracy": 0.214286,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.285714
+    }
+  },
+  "records": [
+    {
+      "record_id": "014ad5e5cb5b81e8c253e1b3e6da57a05459e5303d958b9f46df14c4e4f1c3c1",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.09090909090909091,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "01a748e5aa5ae0a15d45acd2975a8d2f8d4375e7b061611ab6d028ebaee2b090",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "026bbf078535f0855406a315c5bd649db3b7eea7a3dc73b0edc0822c0be7051b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "02938bda93c62f3033a8b60445af949f0d9f12105e2600eb5ed4e0cb22c44ecc",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "02c67d235400e08dcb8eadfb9fde7817204695fed5e144665737ba44e64ce635",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "041fd122caea456ee6d68c713569aad9b23831ed32e9f18960c87c0c83247bee",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "04a8681e9c433abca7f204cbb4509bc104c022b62b40001f63ac4cafcbe1bee5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "04aa49f64e95c14e1b4fdc080a6da865c9cb4b68f1862781b903d182d86fdd6a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "065fc8854aaca73cbe1a531320487cff0cca2566a39e893d895ec946d7310c06",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0664ba69e773ae06bdcc8df7ca8f06eca4a76f87caeebeff6b25b4302bae67b5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "06733e1c3be9d317c1d1540ee826da251bd1a4b8e186974262987ed4eedf3148",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "072b215d7649796d1ca40bb01136c087521a6afc50ae812aaf3aefd79e3acb3b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0765ae06781917e8e1e34811a6777c1e467822d08eb49456f953eed1026e2dad",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "08422868c6a8b5a3dcae3bfcd1fd988bcd61f6d0129ce2cfa1dbedd830320c6b",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0860c3986e81e87e17209ebbed09c674246d9af03e078443bba176f8a625d061",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "08a5ef289e63262758af86377bb4b5e37acb49b35b260a4d4757397dc6f41f62",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "09742b179e8c309bf4c5c822c3193592fa3909ad4875cf37f8012a84a9b66b2c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "098934c376849cf726f08c30b3707d20f622b2ced2e7516275e4477cabb313f6",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "09a43f042f384e025e24bb15d8a9b9cf173766ee52db54d599589d68e8c34a5c",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "09c874cbb73ef307b2824ad68c426d23131eac7e69b71b5e39bc58683cfd3b2d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "09e523e7c010f0d7590190897d693e6709a4d882c75ab8748f9cedccad668b08",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0a1a5dd4bda1989425554e4d746ab79917ad83ae0f9b99d856a53d4ee7d973be",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0aa1423039dbc5f4bf4157e1857b8fcd8df02851a5881cb1083dd4eb25ae7f42",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0b1b7996b2e7ac3fe74e324077c87c2c3fb30250bd18796b1a25b18bec1aba23",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0b7dff8e734b3d15bbdb022fc9c80a5e9845b9bca4bc468dbbf7894b78ff10fe",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0bdb95d7b6375a805c44ae833ea02195e82bdeaba3b77deb8276dd863f84430e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0c452ae9c4af98eb9b4145760e0f14a2ec85e10db90d47e90aca8e5d178b0e60",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0c702125f80f6ab9ac837a98c902f33525b24286b5baaa542310f57eac5ea6ed",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0da04ebde00f9318c5d873f69600ada107d7373504840bc2d6e3c934a7eb5ed4",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0e22916343b775f1b80725a9342db46df20476e2055885beacb377032107188b",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0e26378193c558d8070f3143d1ce90a52cb65c0bfa2fda05bd7752dbb36e1c49",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0e7abdc972c36677d7b617fd18ea447c26544c20c1ca7810c23eb8644c7b128a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0f1de7ed75e95cb5746721d8ea9c397c19c5945bb24d00cee94846e0e22a2d37",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0f1e9ba1d1c33d64218547ac65717027a8434d742df266d75e3456b00d62e7d5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0f38da589290982b27f5ccfff9078391f71838010eb98ffd18680a86b73b4861",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0fe93469186f9f8570410efde30ceee7e289531127bb040f3a4cde7becf47931",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "10f77e9bd9b494bb0ccfd0c038dbf08070c5152cd47185ae46aaf95349330894",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "12dd032b7a50f00c3563dea46876d8fbe19447a172c5bfcc3e9d7f06cf972b61",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "131bfa65925dc744f0c4a9f0c4ba7a80122c9d1fcd73daf899eadc22ff3cd623",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1451cb0775eac3860fbdcda7d091a995895eda2bb10f768cac5dd27391230771",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "145aa4466221d693757e89f62ad7b1e7800ca8880c448ee30b3e27f5dae2b725",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "146a48e111c3f8f16c053a8c12e9a7ff9f8dd01ec910038dcf65506915aa286c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "14bca137bc0149d2795ac0a1636b6b4454ac18f9b9bc958aaace71467bfe584a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "14beeb19a435b9cb1a1cd6b89850f7800b17acacdd37d701e513813be871f44f",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "151f1e0a68afa2d960fb7880eeb74ad07d51b12a0a1126d5664f4400a77a189f",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "156a74a58f22811b1c9fab6c234f36890051a8261ca22680e655ab1dfdaf69c5",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "15b7da3629530c982b27d007b93fd3068055f67b18c072bd510f740903333679",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "165456c06b5fafd7fac660078e6f546e70a0859f904e676e0298f968f2c3d0a3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "16e9f54affc5c4129f76ce930c27f8a79e0ce03d08f886cae5089407b25ff0e3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "17559b094e618233c72af1b6c874559270172beead7da561c5743262ee3f254f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "197ae6c3481de72b5f73af15c7de066031d8a8ca3b304c66806311940df5e778",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "1a3771d2161aa38857a887596c5abec46cb9aebe2985fe80670e367b8f93d449",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "1a7a700db5bc6b1ab4bc9a1bafee7b204e983ccb2b3e871d57bb781d21d1c415",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1a9a984d4f2d754abec8c3e9ffe98a9170fb8fe5f42fc79acba7bbad7228cb93",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1b116b128129c0b2ff8ac68f6e2230df0fc60883813bb3ffbc714b9eae4c23d0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "1bb7bf2f3873049ee01276bfd48fe80247a3b7ee6d4fc0e7ba14d9bc53f662d6",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1bc29433a1396226a0786d24e5fb64c450265d627828012873db529fe6e93407",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1c3fff7b30ae88768b3957253fd79c673729995d1e0703d5b687fb187dc97da2",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1d0743c6e3a44d844cb2b120e0ec09bad21e417d574d40a670c418734598a493",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.11764705882352941,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1e092d357d3327916ee27c69b22aa53041272481a26f8c8c20d952a5f62a0267",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1e85ef36046f862bb3076ebf2954bd15c322b574bec590b63c438647b1af935e",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1ed76271da950b68ee38551148dbf5451facdeb8178549bd807d0e9ff14646a2",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "1f164e9e82bfa940297f2f851e53a46ccfa274309ccc6c1f8bb3d36fb744b36e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1f1d3cafefa73386294e872785d2b7b05ec70dc2b704d6154847500bfa11cf78",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "202d0a2b2e5b060df5ae846460f04373251c457826fac10b2faa7f9396cb5908",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "20432e726e03b2c4a408b17016ab192ead850ece80986f859f0b93bbf605f340",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "204a574b099a7ce11d5eb189262d85d273837ee27fa8d4e72b731152fd766c26",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "20b6b36d6537eb504ba37ffd963c136177b207b7d09d6eedfc4fc448ad0163f1",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.25,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "213d51a8d5e91e85167f5fec2c644a0e9dc592529e8ef2043f829cec5589a306",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "21a08d360285082087b0027b8b68feff7c9a4a4c32f47491861f583ae46aa1bd",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "21de5337731eeeb3582f171ba65818eedbaae3ddcf4dae09a7583db20f5d64ba",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "21e1d3023306ccf1607bc893325a40cb74bc9ce5a54d8468c50947db85056505",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "21eea7f4ecfec891c32cf461a86f3f7af3507449aced1ee6170bb9a0d9655115",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2255c27af72f17e03b5c693e5bb88ae681c7dd355f92d2140aebc70979b40fab",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "227af18475d3134e5d78241eb6e1c7f4eb558d9eb2a0411ce11aafc5d32d108a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "22e0e6e0293beca07c2b0bd8e2f7a984f1d6ca66d260f6f15efe214e710687c0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2304fed3d4d5f9a84f8c66fc064d8da7817d924fe81dc6d3036e36cd5f186706",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "23180528cf06066b1c2fda94c17be0d4bf7d54efbc23f4b79c823d4bb099f5f0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2337271028cf611f814fa4b37183e11bb4cfecb7ecda0028eceb9dcc17e81884",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "23ab524e7defa1c56c75a4614754222be738bb38264c305358dea0991d08739a",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "23b92e85db8dae232bbc67436756114aef080ef8d1668edde40b34f6cddbb259",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "23d45f66b8b6e0b5e973e8ffdf225bd70e06aa0dd5a6961343647f144f6078f4",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "23f5cf21cf3e26be5e373ab60b8542ac7a7d01a9153d7fb912b578823febe6fa",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2420eeeba974167acc6caaaa23b50c6947a64192745fd177664ae48034f31455",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "248e21bf606a73a5b29a9d08f6bae67abb3657037c63d9bd1c822be2bbd469ce",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "24b08293a1ff8883222a5386b4fa6677f86f396a09e9f157898d5a22962b31ee",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "251c41e7a0b1c4c6717f971b6d095f47880eef545ecaddff03c2add5493e39ad",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2543b2a877b6231ca0e662dc6122ab76b0bc35d5bfb4541bd3450d5e856f2515",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "25bdbe365c7b923b8851613bd8fc68ce95afcd433392c9aa66b87821e52e895b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "25de00b3aafe85e0e6048e7f93637b179cd108d70cdd449aa98e27fa4c5d7f94",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "26af9e3b57f17396a7b80d4bc49786861394ee5de0da4b7995f460c33ce1c0ba",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "26d8f67882b59cbac68e9ac6f26282b89e4c47d713ad817ed4b9a8669ea16986",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "26ddb7c3b2f5ce4f1a87ad9fea14fad28be633248e952b27a22aaa1dc17526f5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "27c09bbd2988d91dad4d19d34b8db092c23776d97d3a6e0069684526d348abb0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "27c285d5823a9b1de72386863743928bb20cc8380bc35db831dcb8ee7b721914",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2838dfaca37b0476c018db02252e04d2bdae11496ea78173fc346ea3af790389",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2841c8a2d12c562219039ea994cdceaea78324250211d0a7f61d53c0970f95ee",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2875aa122d537b96456e2c2ddf751e7b732e001dd84cb91474b0a67f491e71e3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "28ecbd592c6e2eeb6fd9b4431a491cf1c3e679b960dfeb3634c310673157da60",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "29848a2cf1aca89fa888ddeb215dfe77359ee61542bf9c23a0869e6966117a76",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "298d30754f1937846ebccbbda781dad92f0a59363d3f47a1c290543032f530c7",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "29c132416612aa3fb78f49c04ff54ce00518246d22a0480469ee204b80c7ba3d",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2a05836ff1577a190d679a1f11b3f0ed4b0980fb619be5b3680abdd60beab0fc",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2a3fcfcf774e992aef63030f2693c4dabc89fac4409915188d1e40a87545ab8b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2a89e609895badbb637499527fe0cc396038260fcdbc04e0e8da9e42ebf5ac21",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2af33e33a969bae886b2546c45cd1f573807b8a28c8d477cbef48a7330bca7ab",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2b5a2ef15e06b0270b3d4a5deb14eb44f1b9fee875587de0da64e5cefb53b73f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2b8c990ea3833bf63e8d5bc615cfa988f36fd7f4861a67fbb0ccd2e4d0d1eaf5",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2b909567871bf7ffd90eb79e5660f3d9cce12f8db9b0e3c3fb1acbc3b0bcb805",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2cc2283dfd9e724cc3fc11f79e4f8db698d62841b6d12cb44a9525383ba4611d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2da7808de04997034bff95df0ad23a1540ded8556509fb3295c93bf56573c5f2",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2e03de1f02affcfd1f0dd11d6aaf41aaec65e0db82234af1ea0713cdce30035a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2e6187e0f078135a8733102ac3f631033417b49c08abeab62b61e5b578a1d0ff",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2e763f9223e5bbcc4fb9bb9bd89b36b649e289c39af95d8cd8bf63a5b6eb0ed4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2e83bb9bc5b3586a60dbfcdc33b0857e37bb8f4165b4046656949d8ae17d32ca",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2f5168d700e3c6609b41edd779b2cbb3aa77b56571d1ea773b2acf72330cfb9e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2f8c44b22a231d8f43b3d7b78a4300a67ba1ccc6e10d290e832a8bf299124025",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2fcf79c6b7290a77f144b4719072f601eb5cf7d56869a79ff4d291bfdd524e9a",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "30197ce44a3dee1759ad225cadb550202b8cf5799c2dd8b2cce601141b6b429a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "302294f6c6063433970a34225128951fc0d3d6100c1ee45bdc39413b4d6f481f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3094de3fa5e57fae5f38bcdb590741c86c1d6752a93edeb796774c2ff21a5544",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "316331e983266f55d5ae189a011067b075d1278d20088e664fcb70a1fcc670b2",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "31bdc312cc6fd1ad035f66d00e18c782919623ffd63993f8d9f7583c57b60f06",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "325f849a2b630f565a411f1ed6285c052c8448dca526a798a910ff97a32a3b22",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "32a48f030be9ae731a1b97d15f1ce688cceb3b5e5d78509e4a9f44bef79a9f08",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "32a9a2f979381f18760c6692303249bc00e1184eab47dc2bc9d64ea4ab042ff7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "32d96095ba94fa1a0888d425fc091523fe9a85592071705e98e288a548e9519f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3301f62687d1920d90523c312416c1e67f4832e7e72d178923f726df3a9e6eef",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "331084598f25c7a278e9f5446b9e4965f9f6420fbfb6167bc12768bdfebd3724",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "34790208e3dc57c82e571e5446b9227838290fc9f14e95e2d41963393d6f2d61",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "351f9e4cf5cfe2e9ed0a6751086df569b66bf6f6830bf78c53c83ffd67a12845",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3575a11260739e887a46c5cbe81f6b050e33ec7a9c354a2793c32cea8e5e5739",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "357eceeb79e48380f7c7970056275a40e5f520eb3d09a3422545cedadf5e85f7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "35aca1df7182958b450bc493776747a8ba6c02626dfcf272dd780d8974398b27",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3661820bce052797503f97882145090905b57d78f9bd977c833cbfcaa8083eef",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "36a0951659ea9456428ff5901437ce8e5fdda4f7849d8cc65d72c6f4518191e7",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3a8e5d8a3636d1ead5e8e41833bf757ad3498e4d5d8eb47703d9d8ec78116058",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3b2be83bf5c616e8c79de1c87f3d2b46f05485c4cac48831507eac7f4ebbf954",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3df052658f9a944b3290d002c575078441c5977beb935b5ecb84bf9527e47131",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3e825eed6edd0d1e0b41f7c57cdfec474852af872fc170bcddd94d59a7345452",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3e86a4b212f3906c7aa159d1b41b761fcb4333143dd871f640a6e75c8a442994",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3f51c19fa0f95bdaecce7c37ce66f08219800617ebadf1aa20963e8ffd2e52cc",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3f59257ceb5a0e3178db49328b287c6093dbd45bb8272649cceed6efeec853f3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "401b6e5926f17eef181e562eb4b0cd865cc1437c5fcbbdee741432e37fd5605c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "402920213826443e174638bb39c76b75fd030cb42ae8c6d22a38fc6bc1f75f19",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "40c2848b6473d6b9a908b9b7224142891b6986edc1bd857ba90d413877339ef6",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "41244392f1f24b4c7f137189998680625ebb40d1d4e8c98664e4c2c7b6ed31ff",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "417ba3d64b82715e90d4f8df961caeb1b76d91b3910f8ed2f3f7540159af0d33",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "435b749ea88e3d9759cd2b8b251f29527212903e587d74faec3e48b3a40aee52",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4498aa67c6b5e6b290f8fc3eac52fad936e65982818c0f82a49c2596aeb4bbd0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "44d94f040bd4fcd408f72abd4726efeb1046811a9a6f1d640a4d9e1c153c3339",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4579bbe0109b82b96caff0aa2781df6181cd9c6dc4a84db83e7d0f277ab9f4cb",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "47774d7549921e263b551b7a6ff476db85c2d5b408d4185c73601a37e9b8ddb8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "47bfd2120ffc29c3c369aedac3afe22537c7557a9459e22ef9d4d05bbd46b7cf",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "47fbdb15ab931d9a0779046f83ee6775227e88d6437a52477e1918d9dc0446ee",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "48dbba7315edb19b30af44b09a5030cbfc3631b3beecc99036d8b10d2cf16425",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4b9c9aef3adf2eb007f905ff07050f398e2f45e6d0eaaa12d79f0f63a3d7619f",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4bccf676beca21d1758d1a5541bc81e3417b2fd69727033ed5323bc821f7fd58",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4bdd896a5ddd9a74ef92b089d2230cbac68c3cce729762f90651b0bde92d7750",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4c230a3298f133ab91258d970894660f5aef71391d34cc0b2c6f7810c50ebc79",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4c3dda3d528ebaca526ef802aea38eb1154ddd42fc2a6fbafca710dad223fed7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4c5b348db41f4327457a86da5049adfdead126daf9c66ad7307526e535cc2e39",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4ca4ea5103d5d8499851bc47f44005b7f220f977df918a008953c93f2eeb083b",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4ca85c3e8b0e3354a25c0629a68d9b0b816f624b3e2c3d41143686c0f89da639",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4cda932e6296a493153e4b3100c7649dd5fd04db1f4476b1da8c68eafb6b9a14",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4cf2d06b1c11098d0096d8542d1ca2deaebcc49138add55330e822fcb0b1b16b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4d2d04d3115dea09278a8791c8c3ea6c79c80c5769acf619d600ab4aaa593e8b",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4dc71c81e1e0e597845106962b48d9b1b7298c484af384a7ed6c2cadee852527",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4f7da745b7688d90e71f1a8787500d9e1944e01b59a83a6c52f590cdf985f851",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4fdb173e74ab16384a8c99fe1612263dcd105ed58ddbc4953aa33c95f6bf21ff",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4fe9f1722c93d4770a0125e8ba447dce97d665d9e5f365f6655496a8a3723699",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "50599bb7497ce46bd721cc1e0328361fceec8e616713ee9c7b8198389fe381a3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5106db7e0e95d823d6a0e126b2662ecc6b60f67991410c6aa04e5624a51c156e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5108353ec6478de1bc908b199367048387d4842c6d708ed0a9b02551ca9b68ed",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "51137f8ae1e5757629d51c98e282d2dfc2b3fe85b4432364df85f3bf32929934",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "513c29fb91985f2aafdc07b7fbb4f6ad55d38ecad48c1886454df459727dff0f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "51662cc9e9f3f8fc8182970ccc48ff347e6d52494774ee9187d80fac1e705c5c",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "51fa09117b12de59b10eb9003c0b340250e35a8708a4796911efdab2c03d36dc",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "524a5935a9edc0b4826a4d6dba3bfd288f62a150a500e9e5ea1d6696f0ee9968",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "536d5bc7785f2cd6797dbcc9a9df9bb291d8c94fb285947b18baae56110f0c0e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "53956889f25c60c9303bf0952dd159c8d193c97d914565e7ee9ba975ba0522a4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "53d21fbff3871a88ec19437a963420500e226c588f72bfc793cd692f9107cae8",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "545fa7afbefc7a46c45dcbfe24f255d28a8c36c33d000740f17ed742e324f10f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "54b895a6e2ab6027c76ce5a7d4a2070b4a6eec6246b01ac91d356d0e360f964e",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "553ff61b70ac003e1264c6f5dd35ed8916f1a1505c19bb167534f8540b110f05",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5556aa7f8d6d29edd5fc2e87eb551646ad45ba89c3873c6eadbbbd935ba7f44c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "55fd6baa4f67d7e9739a7659e18b5e5470aefe59ce114145b772075b212d78c8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "56bca7c4fcbd8b30b7a57defe0dffeb6b653118480dcaef0d77c13cb67bf72ad",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "56ef6b2630fa4cafab63949b76872a1279ff6f6f4918fe7e20ffb12ff7bf0df7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "579fde611591ae2b24bad77c44a3438478b7c2bdd62323fe808e6680b02c3089",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5816dbe0d09b295cb7e569e7973eee4acf5c373f4158a699a97814d98c95ed0d",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5851b3b3c270fcbccdb274b9cdb02802df56ee326975d1eeef26ca74114cc1b6",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "593b1c62dad6a2741bfd3160a7a9fcf16c20ead99322e6631eda3c9d89c72015",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.09523809523809523,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "59c823650487e3342db79b3b016195bcdec69ff78ba7a4993a8ae6e4dc3a4a8e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "59f4ef4c640986a2322408e7fc8e88845f263ffbff78d6fc9604a828537baf1d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5b1f707ad1111bb4f8085b3510c330e370c1c3269a601617e6604a26c2ecbd9e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5c267c5b84a40d32b0e93ae921f5b2ac6dda13eb54b8dad8017237f7a952315a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5c6be04153330831f7cd476996ce9c53c1eb05e4698e16c7f14c53efbb3363ff",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5c8b807b9495f809a5f3397731580173b74e2a92494f7286735b70b82f36e2db",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5c94af4b549fddd53f15b1af1f1d1ec89aebb05fc196328477e4bd83de0a3183",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5df219b39699f23e5d030ba43e3134473866df77dfed591d52aaad4e2bc79b17",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5fa2fd6b5b567ea26ca25b5ab1e8d1e1dbffa9cea58af2bf9ebe4d10d54ff944",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "602bd7084b56478e89ae4b35b52f9b2a8b9f96a3bf32499209bb4bc86b31b63f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "60540109262cbff9454aa2d86cb78a38845d2ad852b4760a1394b56be42665a9",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6270103a3172150c70b9696ca582e0ca907c88a41c9a66c1fd7f1c36df8d105f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "628c772bf3ce643e04d47c5eddc06b42fb98e151633332cac1edbecb03980299",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "63008295c6a82b71e79316bb2f30dc82bc0faf44e5f73517f0c5d00f5fc8ab7c",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "64915928d655ee9bd9122deb206c2eda44391f58fe163c1035f99f12d9540728",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6512cf094345c89cb6d5e13906d38ee2dca73f9dd7c1af80d4ee78846373f184",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6517f134c854f43af1c2a9ab61521119bf9f36509b7c0bdd4a02a472fd8ce543",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "654ad60b91d76d229875f0e019ab40042e4db93687692514630219e450e41a68",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "654f0fd73b5eaa8be275bc56df86c9dc52b18d4ea242fd60ef8c5f9b2fc81003",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6552ee1793b02b008461bfcc6f9d77e0fc82ed17738fc9992ae6b8a682519d9e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "655470945a7e01292a3cd95eef841d59ec80402936684d9b6730b4adcd72df9e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "65586d211054738561cc6c9ae4c9265302953ad8c53c6d9a03c4231af86f0c37",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6588fcd54163586d00ec2e6d12d07339276490932f211b0a577b808807c93752",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "66b8feb04efd95a67695001cf15c378d064c81691f6ff0fca7d8ce195e7df2dd",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "678bd25c0e96373cd3a0d760c2652af2a173b836356b61e5c7320cadb8217ae5",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "67a165bf615e20d73f55d25742f5e3be32409abae8fcd71e77603d608a0f7f7e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "68937033db0a86da4f37ef141e5ba7d8f9bdc8bf7c54beb1c33c301e55b47d38",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "68fb55a5718cd6397e562e9b14ac458b2b450e9b18cee82fe09de97651b3048b",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6910586df256809e0041281d30593dfecfd9d96bfc2a29babaf291721b7a3e6e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6939326e16e0926de61628ded5949444ceba8e796cd9221dda1058e0b73f4ccc",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "699015b000f6034480e438966b7570070a75a64b2432ecb0fe82f3d93115236b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6a5c545899d8c9c6fcfa99a567b129d3d289f0a9f1a063f9b10f6792b7893a2b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6aee8b150325dda7aed96f89b8f38dfd6444704aaeea01e569a5dd0d2a0e2546",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6bc4f1779ed0dfce51bff20a144433e09dc3832543bcc143959654b26e6890cc",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6c7555e2ec4b4ef221e1e1d971aec5086947ccfd20565321eef3d3d86ef55c13",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6c8c214449febee5b10774504758192eddee038f18b7d973e02d27b525bfa3c9",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6cbdb5ff468ff8401812c251981b2779e740ae8889504002331319406ce62919",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6d3a861b7804dabb6121be6db7fdff510c8b0f1451ed54310e0585236db6623a",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6dec592c512a29bb556c33b86a995f5752e7608b48a271021992736cb7ab0768",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6e81125b4109614db0a152dbd3910e85d2c08c921e4b97d60b71e28b03e031f5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6fe384a60d79c4081925c96e527b5702bdb5d3879df3a27acb634f6588e9f810",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7004a1c89d55680d44a68012bccea894b0df2d900b980ef5c2ed99e5001a288d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "713cdfe596953d12d924c3e8ae4726362ea1eaacbac9a606368c53f9d3a1afe0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "72980a96ebd90b655d4517f6bf4eb1a1f0e97f3565356a2ca574fb9a12eba6c8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "741aaf13410c3b455da1d499b1527927a5d0be19ecedd9f3443ad2b77257fd30",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "74f5bc7f4ecceadadcf7230645ad631c86e2ede7250cea8f2bc2763f0a993620",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7507d822fa9cc5a9c352c334991677561afb6a1dcbfbc289dc4f3ea5bf6dec42",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7512db8a974fd4f553d339d0e4c9a1e877a256191f77903f1a3a434bf8db07fb",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "75c5cf765492f1be54e44b964f52df918a569e5ee05533908eea6acd9f3db1c3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "75f5d8c23acc2103c18d947019754593844f94b7df3f07836dcccc0726ee508a",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "767c29ee1e549a9ecb781720d27240a2804875ef0f7396a51e77f682cd2c54a1",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "76cbe26a634289f74c0e09451ac98cef6bfd46c12e72e60696fc0af298cbfbcb",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "76f17ef5eed054fcb7571e34e6ef79d7ddafdd7dd9ea974730eca3e87467ecc3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7756138f61718c860e12b23d710ffe06da7c2626c5993b1368f7a557d2483e68",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "79bc0bfc33e2d7a97e1ccd8c26759f5d296f78440effef57dbba7217f3232659",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7be06517dea9f869b7eaf339f02c2a689c7a217cda83097f2574bb9fd8f18b0b",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7c5999cc371226cbeed78af7909ed4bd2ee67e5f616893b8cc7ade97f60a4916",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7d476b0a3277832421c8ce1109f267020e9e8346900908765ea11887823ab215",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7d85227ba165014271fb8b2afcd1a9df6b197cb6aac8e902c3872b7dc1d67796",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7e02615291f457c6f0e89fdc881b42358aff7e47906c739c72de6e5618308aa2",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7e448ab4a6e31feeebdfcb14a03c6e92d399ece3fea5f76f6cba5780f14ebb16",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7ee561a17f7dac80654c6988bbc597d5f24a077ee33a121f13a80dbfc2dd9461",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7ef43f3e8f41c0b2ad2df99768fbe011395e4a932bc4822cf4c3dcc446099150",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7f37f1949f4aa758cc667bdb1653f2243df464d76801dc2343d36ae15da81584",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "803025ee0afdeddf253b28ac1c52a3c4b72c2266357c4e27541a13a1b8896a68",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "807aedf96699aa968170d0ab120ee53bebaf63a6400e6f0ce6bf42de67b51624",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "83405da3db98414ad259cfb8d04f16eb19817a6cee324ee3fbce33d1ba5c92a7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8393dc6ee4f459c446ac85252d62b0cb462471db3170c37d45f17f9213007f21",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "873e8e4e2616850189da09072d6e0fed3c145da89ad008e35ce68e05c2bdec35",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "880364631b5f7dc6fd1f6bfef15058a06c1ddb2dc1adb5df2b19fe92e906f87a",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "887be8ce16a58b8c97f50ca4a7e68913ad1a0e44cf904740966c146bf6fa30fd",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "88b578e01ffd0c72d4ba7d9adc1486fba66ed8255d5d2d19dcb8f91bd68b7011",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "89525399d121e7b7839ba42ea04727adb05b9fe4811cf2e15b9c4fc343302193",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "89548d8062baf4f99a1015abd57911bc8c44726b72825c8de0d69b759ef4a2dd",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8a88e0521c0dfb77bfbd24dd0c098ff81b5f7c02971ecf24e5bf6ca69f4016c7",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8abe5e84a4fc8771f66280868b63e37e45903a5868d33d69d75bce50c56b86b4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8b573779044c8bb9df97fe943ef68021bf254242f7f990442fa65615fcdae133",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8b7a347716bf57abc416b7f16a9cdbfd72a67ab9bf0c7188919bef911686fc62",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8c34a80fff7e579c5075572495a21e70936e777a12d3484b728008b5de579865",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8c424561e9fa13db4a71299272709171e6d36a42c5c76c52d175f3c330a7754c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8c4cbdecdd0f4524a54abb69ffffa4efe0d3d9b94b5a031b9822c0d4b6ce1c46",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8ce3643610a64f157726ad4a0009ac1802e81f80764256a86e4f6870a256b796",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8d54e9bce9fbc0211999957db300c9d898c3e5dcb3525e4440bdd0a77d3c9e1a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8e2c6bb3704f89ada5f2df33b2405cd0bc3b8c864642557f2d571b207f8f225d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8e7cfb6925fc3d4ded9e11b5ca67b236c377ef9e084dd0e4bd51d886e3439e8b",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8ebe3af5aefe96c86ad17944ec1d38ebda39395efb2e799ae6421eb496c75410",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8efbaac26d36af1b27d8219aa96ce51e59e3799369388387d50e770947e7a43e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8f6f6103a1cb82f3b01746a7bc2725a7910b0e26fd9d61793c688a9343123956",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8f722edcacefcf990533e415735e29f8617d3ef9e7e8b6f0a975b84f54148339",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.3333333333333333,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8f7992c0caaccf220bb810b345e7412d9bde40ab142dd984a0d3c73d541d51c5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8ff595b6b6b83c45970b90cf27a19b4121b74c412a78a98031ef972de2000621",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "901f59aae577e0438790c6edd13e0c332fc97bfe864bc428b39f3d09c558bc62",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "90a90b9c7f131b6237e5cef767fafbe856423a3494dff29afa882d3c2c35d289",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9150e209f5c752fd0405f1638874b82eaf8d6ad29d6839b5175df049400e962b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "91e04241ac7a3baf0e269e39484cc31d0df88cf1187790b87235b3a0e456b1b4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "92a8830302fb73114153eb00ce5ae57880e1b88d0c689f824358cda71e992ea7",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "92b22fb7c819da2d36d19243205a379dd9735392e3b65951913f1d5a1a0e1c40",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "92fcf4fe210ba394151ea576284ae66d7a168c2eff235ab3f6dbd714d4be715a",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "93b98523af3d033bdf31cec803e0cf8762132600dae0a350ca244ed7dfd014f7",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9425c173009283d208df97c47cdd4a8557cd241f6cb96e220b77aba13cf36813",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "94408dc4af379f2744ddd4f9f0bc9548503319497e6c82526b8d06f0d9d45847",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.25,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "95153cc8b4db1e807f0dae986aa9fd0ac6055208acde8df6e83e165459fc0426",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "95f4294a19cdc95069ab7af86c546de9b44999b2c02bf90079dbd9365b06b7da",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9621aec8fcb8824a41c4105c264e2078c1c288386f2bbc9148d33755e744331b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9689049a2be2ab631152cdd337f01c603e2dce027a484e7973e6168279c04caa",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "97bb0a2be778acf1cd0a7a31b03caa42167c31bf1364e5bd5f0f8a6f28100c4c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "98c6fd436c4c7e46e031c1946b368c2982feadad89db439743eb67f3647317d9",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "991f42999395b818b86ec398707e4c0d113642b38a7c1370e5c90a15545d7db9",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "997d93e129ee24bfa9d9caf0ed208ed67e1c564a065a3b7cf7a64fef87e20b32",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9a52fa81350574fc23022de5ece50421837c5df2a3e7466bc45d1d644c90d80e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9aedc83bb1a8ebbe585d48d7cddcb0a1f7f1821c737e32c89ce5cf80b6dd85f0",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9b25df01d6ab57a145e64866df552a858e732ffff40ea2a0fa76da21fc911feb",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9b47dec1fa605bac9625fdc0d11eae33be012d2d3bab0cadd44d5d7ff1c57722",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9bb3f0e2827c706b71b3b7ba9593aae18e03d1c52646f10accc684a8a7ef5e2f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9bfd4ed94040863f6cacc8ead99074a22bead5811472942b85dcfbf973495f7b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9c40f1aead0cdea75cf7b4405f681b0ded68312d95916c24cd7d2fc5cd5b0037",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9c567639dd2a3be7795b3a276df9dae28cf264d3b1aa13a37d37e73dbb487a0d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9d48fba113a9a240f5906a56d71d3acb23023dd16899774302cf83fe446e6967",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9d64ba4ecffec15f18d7588b516f686125d661035bbb87330c7d47756de87448",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9e070061a2466d0b96cc85c37337bd3773485b0384814b5ebfde8981fb1b4f1b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9e7e0e28b1bcdf97dc39f7687349b0c67bb058e08e3b97ba1aeff3e8fcac57c8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9eb829b12ea45e944642a5e921f599472c6673000dddd7b44c186a3b4f2769c2",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9ece447fc03665354b2aefb43e655cc7f66b72c3223e464334376668ebced86f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a05cd589bf590c9adb99414c27634212251ee77ba4a749475f21e62775a6b2be",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a0b974ae0d716c2bee49a5cf5c97fed1964b39fe056f32a07070b7cf1fd94689",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a1d669c11e6abece23172b9358571557f69a3f297d72d1572cce2dea5ed8b025",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a23c59d927f44121e6dd3ab13732aa785d4fd0076d04ebb4791af05a45a7df7f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a4145ef92b48f44a3f4f4272c674b894fea4416796ad88c609f7a5d0183c4442",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a4c2afe97c2f8c47a4b690d6fd1f658f8d05f552eed1ea8a805d2be26bb6f72d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a5091bc017ae0ae1cc8dda06097b54c15c7faa3ebc4f4245b14406895cc96d1a",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a52fea3de83b00750b40d6b81de8328af1cdb084735a7666576a7b688897a224",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a5355c878001367d537e81ce52b4eaa50dd4720e1e1c01f3618e86693a1f1b44",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a5b84c6a703fc8dcaccdbf1fad8ab25b64041627e9db61aac0258c46151025e5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a6b068c70e91a57c3847d98dad91a59999525b10c38b405ff051000663eb8c4c",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "a70ce2504d02acf926088ace10933994c63311345b9b69c672968ff2a3208107",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a73ee71d9639accc5312cecf19a681c6b527f10fd71bfb2406ebda24abdd6e1b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a7582d1eae44eb329a705bd4c6377c21b2243d05435a94a9bae9868ff77e3d50",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "a8a7ca6222dfa835fd593638e442c2eee90c7644893b6951708a882f4a70f159",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "a91c1275997780a30d5efcd369731604d3db96052f7e75269f0a0d94ef7d04ec",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a983ba8579f4e944e80fb02a87d7c8aff6e547e08f64a63050b021c378c68033",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "a9c547682da78b5b47f77ecbce484f71a36c7e7afde92aa4ffe9a80ea6c4e41b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "aad8b8d0755bc6aed57a87b691cfa58272d95e51e8cd1c2234c9b007a9403613",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "aaf9002ed41e45923ca8d08d86a3b5b7e23bd949316342d292152da1ff83d422",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "ab17ab88a0c4a309f3662fa92c32af0fdad7a2a2328cf88e548bedc38667ba50",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ab54cf98cf1ae15f867321a3be5bc48d8f239981a347d147808c4a9d2a825167",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "abb3fd7ea6385ceebea3bd89cd24adafcc5d69c6d9a81de43e3a2c7bc8fe586c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ac33c349f5e7d5eca2b3a55e452506de2bf5619078dd4250c3a5c45ee8f9c666",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.14634146341463414,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ac4071e9416ad23fd54e6dfd68500d42b839e4f43a125dd1f1365ef90e0fe806",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "ad6bce660839423a14281b93f77adf8129596b9764adf95ab4efc509c1e7ba97",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "aee1ca47afb7644be110db7bf24fe2b7ec1437f8c10cb3c293e70cc312aa14f6",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "aef1724dca782de4ab1f477cd3babada5ae03774982f1f1526009c75c6df3621",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "af0e4d05412514439e918e223c0190912d508d285954a39d60f69aa302e0f6b7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "afc98c9f7d5d5e47dd53d91c2d54924fab9a019c2f03671f332b4bd083b160bc",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b0c676a58559c2abd03012d17e01c23190c7f0c1f85cf02ed2ad6ad9aeaa63d1",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b3b9d72c8ee814cd3baf2c95bab47cb61e64d104a8e1d7c9c0ed6b68ca8158a1",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b3f2e50a6db4f00f0b4b89d78653f22b03b480aa9ad36c789395f271566d58da",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b40fb71ed09aefcda43919af4719cdd22190c5a599e503bf490b8097b319c77e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b46dd92b5eb9ee15859d5c8851f3ed28e3656bde7916b825593698032f999592",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b4b918b0177645518ebfc6bf093547c97fb22083df171b3c607df66d367b92c9",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b4cc67dd11cea5697a0624e34feb9471723c6a29b8312d5dedde6b3878238c08",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b54cf22cec7dcba133d2a172122969a5013659f888a514788bddf8ad32932c80",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b5bc1984ad27c8e6579a095e685b60a0146d0685471fc26df93bda578c18fe2c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b613605f0b882e3b1e64a6b9859f65a21d189f9b5e9943b54f3a2fb1600adf73",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b6e9ec7f1d9cfd12ce4edc3a8c18beeeac9f09a1772c1f2da1a9b1a8816f1b04",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b76d96074026ba7cb598ff37838a5511bb1a78dfbbb642ef57164ce7f809827d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b7a1278ffdccdf6dda6e587596fc349e2a088bfe237e64147995c47965a86151",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b7e3f7d7c8979b6136f7b6b39c2c959388fe5fb02d5cefe75b16d6e4cc554465",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b7f59be02ff830f7fc0ae4ce2983acf319fc353beb6d18a2b00d2adf8300a640",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b84bfc5a1ead99c8a6e4f7570855c006595c0a45f8eb7851a2272c1a42f7e344",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b95368b36bea92c2a71e2172a4b477e8454d3872e1ec98c618ad892b9dcc6f13",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b98f83d3c144aba30ce6c122a50e36da0049e73ba7c340ca4eed7dc5fcc6aa96",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ba288ae466de9a4e9a32117fe9ce0731be1c25250672458e3d4d31a8d0662fe1",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.3333333333333333,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bace462e1c3eb2c92ba7f44158712ef0e54dd1d3961d73f7430b926cac971475",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "bb1271bf3b3c0f49d97f8f9fea786959de3b73ac42ac1de13c1f124505f3ab6f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bb16d7184afdf74d1727044676ca829ede78bf163606337d635af89dbd253f7c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "bb737cce39811201124f304bdf6fa89c1f988ba0bb13c1dfb6fff7709dc9ef80",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bb7ccec07757687b253e8157e721fcac188a4ecd501f3df943d46719d3b16b24",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bbe86181e80e2facb733476a2c7d248973d534265466278aeab3250510974afb",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc174107185b16587c9ee26c0ea6e6b7ce6b2bc032d01a35c3855beaded1db02",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc2ab55836ced2c3e14c33abe435c59970b4af55bcd41f8dd46ce1536d910a78",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc3e8b9be66c21f4d0e17251f6d3ef598baa9c2eed65dc8e784b7d9b6d7c3079",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "bc480430662559c7c295effe2116699d5199b0e7c257438cfe373c8810cbd180",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc5f77f594fb432640f05c4a55161cd8ed45e2cba54667f3438107ac4a14dd1b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bd1c6928845ebdb7492758b2932cf6e7e0703e77e0562d1d9c6e1e8014e62eea",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bd72891461228cf3b38855be0e0a85560a9bc8d34f549c863e5958c5b575e173",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bf2310b5db9316a5a223f4ead4b297ba9d8558411abbafd9771e954666600499",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c07dbb3df6d04f70155e023da86215aac8a36c371e4c10688a77099e076f1da7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c0be300403a697724aa7f5566286710e0ee129c1eb7b02c82a5b86cb6f50afbf",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c1e8993b94096e584239af662462adcebd425c5561aff6b59555eea2536353c5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c581a62efd2a6020daff345c8263c105b1bb0b3028a977ae8724dcbe922bed9f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c58ebe3c953125d558ddb5744d3538acba02c0eb3ce157e31121d97f201050be",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c678d6eeb9575047b3ca819eb0377ddb479ff7ddeb8fc43dc06be5a3d0faa1f0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c6c916630d5eded7d983de4c7f65655d578a8f0204d1677f328e716d623cbac4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c6f2ea37ec042f9302e4dc1ca479550c228b42c505280bd83f5062471565f981",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c752a5265f2b1f96ed8ea7f70983f9b692bd36429048314cbc287a55fdfeb891",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c7540fa40beebd23980dfcff59195e42bd0ed32dd989782b6879ac1a3df7e3ba",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c781a6b63de92d7a6a431a3c0aa8dff2700a530fc95e28c0119efa022867a13b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c7b95e4955d3007155c5b32f64e1e2ae988d365688fadb8b24bfb57b2a30ca55",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c847db46af3d248d30ac2a22ae40f5f5725f3ad75f16dbea9360730a1377b1cc",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c8b1235d454c8113fd445173535c8b4e3f203a1eb88aab806042872281707655",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c8dba1c912fb8b3f8af8932d5157faa03f13acd8b58b13fe6c3d443d053bac16",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c8f1bf8a61a2f71711daa6fbb2c30bc31e7f8d02559f99061229f96a3ab27157",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c98476e755f15fadab821403fa2b3e298f020469d971c923e7a792ffc89b830b",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ca4c9664ce54e339e48bdce153905de6ec8145cc179062fd5f83823c257c139d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "cac35f9ecdce6d9bab90e48652f3ed029db56c92db6f8b1f36bd0525b8a15e6e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cad0a0a2c796670dade29020ab2296f8f9b948275eb7fc84c9e69c618daa8819",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cafa9221418cbec23ff1f681414bb8cee45ebc419b94f63bc12cb61ca80ac0f7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cb691b969a992004064bb2389f9ce23e795f38d6d10d275fb53ae57fca177ccd",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cb8bd9f47f55f2903e5950026638faebabe2affa9982bd8a3111b024d16a33e7",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cbb4a93546661ae450d91b475b7c82b64016188fd00ee946ebdfd08dc2074fef",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cbeb2f01ab8519fd74fbe922243dc95e32e9f281539902096a0d4a731357b99a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cdf744325913d51a38ccf90e6421a67d4fb5469644c3e020bc7c94eb2a637005",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cf12abd5d758ad1511012c004724de27c5f6732551e4eb00d0d7c1f0e11451f8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cf46b86f4214a345710cd4e36c2e2f4fc804280b0777d175dfb398f7303e1bc4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cfcaaa04a0f30f3231ebff00472805c334935b16be70b2259b847f4535c51305",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "cfd3c5d73b116f2d96d865792fbd761a7a75ed7a4c05a99ba724fcf5b298f68e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d0298069e573056139f7992abeaa90ee302dda3be35486d5dbe345896981a537",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d052e17a0fb68373452c02473da2e836b9049d971577881ce8543d4c80349411",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "d16b41517173cc5bf1312aeb941c9043757c6efc7ffa329470e70b7a27d72185",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d17cbcc52e236f42768a791d694dfda9e6f10e09fb1fe4b2f22704ff41df0d13",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d23f444835b2b3ab1089b6fcf9b3e845b486c286bb80b73dd110e1e808fa346d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d48bdbec1684dd3b5aea1c734e6fb07a9bed5f9e5c896e0bd252958d24a88364",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d54f080ecc5b546480afc4a5420276a37c65adfe2edf434cc63c64042daa621b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d59d42d25c40ba6e9986206ec7ff690e5424e23098e5550b595418253347a030",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d6024ec17969ec9c67d376c33ef826ce5228742c2809cec0be5e95401cbbe198",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "d64bca51faaf9d4acb1e592a9889a89791fc07db36b4c7bb4dfe2b71f2e82bb6",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d6dc83b1415532a584e4cc691c73b72f6c6bdb34de03d2fd95a58d5670591fde",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "d7727b05920a96a9b6591c2a32522775db703cbd7965edc9cc87e342d1e11a85",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d8de1eeeebdea8b1e7ab4ad6c72adc4720978c9902d9c9a12b74ede3a36f8d0a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d9cf86ada6b95587ed29ee6cf2826453a977c0d11ae7b0118a039abc4e796049",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "da57647ce1aaecfe71ae833261402c3d919051f82f5281e30aca6e45695ecf03",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "da6b76763e03cf73a09d055a8bcbf76d8ec06bdbd4b3ce595591e167023e840b",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "db306f87ffdc1d697142a50fe37d7a9892abd853d1fec50ac6667212ff2c0d1a",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "dce3c593f65b9e50fc146f977feab76eedbe6e92833bb2bead034ac8708626ef",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "de8eb5694361a52c297b9a7dab8151e619ed0623c5fcf3fce3f79c768b08ddf8",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "de93f58e8fa9b30831695e5b2d84805df4b2fe90ccfe5a736345ab3381e4ce8c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "df10f28fd5fe8a2e703c7aa8576da05a26574c0c145cc8beb463b1f7d7edfd70",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "df3a5e58fa411795cbed358f73feed29cb1c5383fbcc53999d05ebbc1e4f7641",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "df71fdd2d546d3501e18aceb75dd0ba147faa0706563eb65dc6873d1582c283c",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "dfa1ce3b9b8a035591a2856f200dc8d2b022fc723d6570bef402175801abd5ef",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e02ead240ad5c85f0ac505e1e07197d46c51a44f5e7a2087b6f4978052d69023",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e04e49f5998fab162a3ceb21b470eb4cdeb841f8cb3b8a30480edafac08ffe90",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e0addfbf4543e8b4612e0c3d7644af62e97bebd09e7130fb6ef7d01e2816ced2",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e0bc113956158600ce22b5a857ed9c9592e8b156d4ec02fdb44b5922382b8cc0",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e0ff7e8b56dc29ceae3af37424c961f6dc7ff96fc4ad0bcce5eac9449c822f5f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e2429db0476caa25493691d921c0b1cb5296c20e1eb7d721776b7198e9c74e7c",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e26a76222f97ca22547883d6260bc648a19bbff8b39232e68b47a75820cd5e52",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e2989340bbca2d714bd7ac3c96142105224eb71f7b98f32eb72869b1df283f35",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e3ee7075004d1e2a3c9a1870f7842657f1a21147f59ce863bdce821d15139d79",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e45123b6dc19bfd1fe17f07107613a1f563eb28e0061314b58e1dc35cd38f69a",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e4970efb04616418aa3d65a9050d28806db2b54629365c600b619b8779a1feca",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e4c4b16c4b365da2010b10aebdf035801b04094012cf3d5d34dfa67e5b511699",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e4ec5b013e5fdfca503d008a5af145f673350d5a6a2c442d635548e87e1bfc24",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e4f612481fc70f6cc9ccc973eb5beccaeb4031814b01ec112c80e5db8aab6191",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e5ae58c98d6eaf815a4bdab2adf7216b7403885bcc726c4c19abeb0c06677ff8",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e5f7517118ec07bc66523c676619075ba53747477b8158bb515d76ccc46e3b68",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e60676fce66ca611a1017ebcfc594418c9fa28575c9f52c310cde71fa68e12bb",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e6b7f8df177a63609a705d26eb7c22ba772852306ff2b8ca050565d3549c32ac",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e7e99aad6cc02557383b4c90ba64bc5a6ca8e35c71cd807dbd8565af6b85a1bf",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e815821b5b89b57b0491b955146aa1c5e49832cdf86b3aec93421e11708fe400",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e86f444e5b4ad2cb7c4579dd42a1e40449dda126b72d86f86b5ba1a81cae6bc1",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e93b1f6cbe3ef558a639894a089fc22b3431cb4471232c0e4baeb6d3137db877",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e9885538438f8d710df8a8e6388a2f974cfaf2711fb5cc797f117601db3224eb",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ea9a37825e5d1579d07866c6c7637819395452b984a16047cc0929596cbc2f67",
+      "attribute": "maximum ram",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "eb117bd74517caa21ba70d4a9008598c251b54082a45347ba5d33c1c2b984e55",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "eb3d047e44575e1230e96c5fc4aafee87549e9855c28634e94a6b1bad7945102",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "eb753b931735e6267f92468733aad4601fd74440a65a6f20d722dc103d24cd39",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ebcbfe8f75c66ac7c69f32343c4622f85edc6a2532411ead796ff6540de9b00c",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ebf57fd5d91b0bf8b7722449af79594f7b8fc5da4333b5748642139e185b99c4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ec80cb08fdf93e7f1798b82c5b82c8daff5b15bca8037e2306fb5767db7985d5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.11764705882352941,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ecd3fe8ea59eea9d2b0ba93f6fe462505c8bb7bf773c0be39d16f08f2c00bff6",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "edc83fa28c091e98f473f354473c553fbc4a3b4a0078ae78939ed7586bef5792",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ee07987b8603bbc709a59a62b6de38e59f7a1b832d688f464b9233f7b92254a3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ee827e28d38fd32e3974990c29999c1ae954be17df7f653f6436292fe97a59f5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ee8eb168f55adb9b84aecd48edd001a89ab28710b7fe53bcd85577ba248aaead",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "eeef889b6fcc7b68a279acd43d027248ef3b228bec53f9e9bdbcfb8a29456175",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "ef97575d180276c9d001a0e67ddb19ce861218beac937cde638defbff73c59e0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "efab808c5ca71668dd9452a993545526df61a2b5815a0ef24f498f5074b74e4f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f0c94500c21b44822c0c2f7588125a664b3bab0e6d38f9dfcc3b9d7fd59471b2",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f0fb70712f47faab844eff601b672bd9557c2293a7d6875a3c0144d62d4d0145",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f144fc827d9f4cf44dee7a0a60e71ef508c0b17a332dd412d9979b50094785a3",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f3591139280f01bad8e2802b0714dc6b41b82ec5ef40114c5224572f6ba5411f",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f3b63bc966db1448b547c1380930c11ef61801cf4d439117870b96af48069b23",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f58b999643198d6cf321cc022d3be59525110cf5ad26ded7ce8624b695de19df",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f5e57e0e1ce9dda7940183918e18772eb7c56c59621923a9fa1c018d51b90fa3",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f68ab815ebe4aad63104dee2d1b728d61ea2ae419909cc62479ee6ecc0b5a8a5",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f6a845293be270daa5a7889e825f328c878b882ebd3c933e6d3fb6634580507d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f7a203f9ce4ff1e13603319667e740f4b1bf6a59b47f070411911b919c2a4986",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f7a87c0d740ff4ce52b92ef6ed1a17bf82394458ca6f82d77575ea6279b4b31d",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f8702b13e8b490c640e4bfe37f17a06025883bba0e5663e711d9bb85e55a741b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f90087272713eb28be0a827ba896f2d05f4dea351ffdb1c8c3ec0c22f0f7f22e",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fbf7f11c50cac52d926ef88ea51fe82aa4bf0e58b62c76b06f3b45c47160c403",
+      "attribute": "key action",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fbffb4749894c20d6ddb390e093820d6f620c533fd88ed5a32997967c61e35a0",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fc302cf18a591acee5f62cc5b2048743b863310d4729f6f74a34dd60f368ba3f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fc6f4bd400bcccebe0e46c828eb716b9402cfc7a483b89372df460b12462f04f",
+      "attribute": "power",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fcf87c2fe6659781267bb7eef5ff0bdf7ba27f9ff77f77358eb59bdde38fdb32",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "fd087d8fb0f7a499e35e8f04cc0cb24acd66e05d0af053c4b7491e03b6319fd4",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fd27f95b262c194d2157dc39d3af06ae61a24c396563805cb6c1a4c3b3335d1f",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fd8ae163baf722a75262a963b29e7d464c620e56f23931b832425c16ea3df96a",
+      "attribute": "bit type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fd9d8528de2f65282892fd2eb0d7a2eb6d653d0bfaa09d2dcd34d68130d3a81b",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "fdef155d3dde3123cc9639e93817165da36afcf3f93c778592c2ab56e2d2cf71",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fe117942ebe5ae371ed10c3b49c6beea658a75a1b3bb38d8b032ae98838e17a0",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fe4a109ac134c0462ddca7b736732bb08559ae9fb3a944a14ab31cb2cfd065ac",
+      "attribute": "fan compatibility",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fef9eb7aa36b3f3cead1303f898ff220be96137c5b77c5b7d3eebbe7245d3205",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ff283f7744b8c33533011fc416dfd8b62344d92a601c75221c6a688c5e994180",
+      "attribute": "riding mower type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "ff94df2d5d65e9fbe72468123221b6c191bf5c627d55c5ec29a453875d1171ec",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fff53206eaaaf1b05b94c85454fdf9614daf09f5eaac38495782996d259fbecf",
+      "attribute": "mount type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    }
+  ]
+}
