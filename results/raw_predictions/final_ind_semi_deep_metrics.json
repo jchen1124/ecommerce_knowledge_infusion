@@ -1,0 +1,2904 @@
+{
+  "prediction_file": "results/raw_predictions/final_ind_semi_deep.jsonl",
+  "condition": "semi_deep",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "overall": {
+    "count": 276,
+    "valid_json_rate": 0.916667,
+    "normalized_exact_match": 0.115942,
+    "token_f1": 0.288143,
+    "source_accuracy": 0.557971,
+    "joint_value_source_accuracy": 0.086957,
+    "missing_value_detection_accuracy": 0.728261
+  },
+  "macro_over_attributes": {
+    "attribute_count": 13,
+    "valid_json_rate": 0.938314,
+    "normalized_exact_match": 0.163445,
+    "token_f1": 0.290395,
+    "source_accuracy": 0.461946,
+    "joint_value_source_accuracy": 0.110044,
+    "missing_value_detection_accuracy": 0.670917
+  },
+  "by_attribute": {
+    "athletic shoe style": {
+      "count": 7,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.285714,
+      "token_f1": 0.367347,
+      "source_accuracy": 0.428571,
+      "joint_value_source_accuracy": 0.142857,
+      "missing_value_detection_accuracy": 0.714286
+    },
+    "form": {
+      "count": 7,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.37619,
+      "source_accuracy": 0.714286,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.857143
+    },
+    "heel height": {
+      "count": 9,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.111111,
+      "token_f1": 0.111111,
+      "source_accuracy": 0.333333,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.888889
+    },
+    "material": {
+      "count": 27,
+      "valid_json_rate": 0.925926,
+      "normalized_exact_match": 0.333333,
+      "token_f1": 0.459259,
+      "source_accuracy": 0.62963,
+      "joint_value_source_accuracy": 0.296296,
+      "missing_value_detection_accuracy": 0.666667
+    },
+    "neckline": {
+      "count": 6,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.666667,
+      "token_f1": 0.911111,
+      "source_accuracy": 0.833333,
+      "joint_value_source_accuracy": 0.5,
+      "missing_value_detection_accuracy": 1.0
+    },
+    "pattern": {
+      "count": 16,
+      "valid_json_rate": 0.9375,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.0625,
+      "source_accuracy": 0.25,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.3125
+    },
+    "quantity": {
+      "count": 7,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.22381,
+      "source_accuracy": 0.142857,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.428571
+    },
+    "silhouette": {
+      "count": 14,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.047619,
+      "source_accuracy": 0.642857,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.857143
+    },
+    "sleeve style": {
+      "count": 19,
+      "valid_json_rate": 1.0,
+      "normalized_exact_match": 0.263158,
+      "token_f1": 0.363261,
+      "source_accuracy": 0.578947,
+      "joint_value_source_accuracy": 0.210526,
+      "missing_value_detection_accuracy": 0.947368
+    },
+    "special occasion": {
+      "count": 16,
+      "valid_json_rate": 0.75,
+      "normalized_exact_match": 0.0625,
+      "token_f1": 0.104167,
+      "source_accuracy": 0.125,
+      "joint_value_source_accuracy": 0.0625,
+      "missing_value_detection_accuracy": 0.1875
+    },
+    "style": {
+      "count": 26,
+      "valid_json_rate": 0.846154,
+      "normalized_exact_match": 0.0,
+      "token_f1": 0.072614,
+      "source_accuracy": 0.461538,
+      "joint_value_source_accuracy": 0.0,
+      "missing_value_detection_accuracy": 0.692308
+    },
+    "type": {
+      "count": 116,
+      "valid_json_rate": 0.905172,
+      "normalized_exact_match": 0.068966,
+      "token_f1": 0.342811,
+      "source_accuracy": 0.698276,
+      "joint_value_source_accuracy": 0.051724,
+      "missing_value_detection_accuracy": 0.836207
+    },
+    "weight": {
+      "count": 6,
+      "valid_json_rate": 0.833333,
+      "normalized_exact_match": 0.333333,
+      "token_f1": 0.333333,
+      "source_accuracy": 0.166667,
+      "joint_value_source_accuracy": 0.166667,
+      "missing_value_detection_accuracy": 0.333333
+    }
+  },
+  "records": [
+    {
+      "record_id": "00ef843791695be2b7386ee5b2f80b8e78ec3f7bf5052524eaf3ce0b99723979",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0149d6f2514465a9bb6009c5d512bb547eade2d814e651a65a90bd5e3ad9dc9e",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "01c2ffd324ad7f8a5a33002b959a930eb3cb9ac5655653fe9aa5d2c325b99e77",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "025564f2b23c08cb5312fb120d111f66e6eaf0afabf8b69885bdda17522847e1",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "02da79c817b46eb501884dd81801addf5e9d44fa86082ea6eed533a85f856535",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0317967f6c27c58da5ea894231a6a9f0781508413073a1f6043ffe9f525c9dce",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "03b62c88e5bd0246f045fcaa9695ffdfa4a5a5b97eb95350392b0bc845b29e91",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0472afb413fdcfdfd471f84a0c4da40731653ba72e4aacf406d84b63b4d6331f",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "04c6015a8cc8129b595be7058671b1b9a0196658fdbc031fbd1a7b8abbfa3b98",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "0516adf8641831500d7ccbf6320a0aba9ea22dc40f3f58d086b5329292d10a36",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "06faffa9a8f1bce3a99374bea6da37befd94e750aebe031ec6c5a52e75d8c63e",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0836129c4690b6b789caaf1bdac7f7a4465fbf5385a74689adfcc5a6f5119a47",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0d7640ae3a3c6e0815590b356ee030b9015f0843e7b045b90f10a7b3b30bca71",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0e8c155d5cbb4f049d10e319fd835ae982fa0a61ad7dfb8bba7d6955a3b21a9b",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "0fb32847b8afb5d0fdbb981570f2d31e851f148572a73a8d0f2ffb7b14933f94",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "10018e7ac74ab7ee38a356f673ae671bd4659e68ca10ac7e89310678871f2080",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.25,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "10e986d726ebcb3a6da6f85b3e2fab392d7801f1c4a4865fd1598704a27c6a07",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "13243daf0358bb32280c98a026fb8ea973a5b15903a855350837097b3b0eed81",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1520cc75607662cec6f7dd9c4470420bf6d426f3012879b3258c9bc0d483a5a4",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "157fd9e7d97aefe3ed8fc32b5714fdb8a248329085fb03a34cb452298095ef57",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "16e0b52bfcc62c39ddd385e6407eabf535e7bbcad31d55bdacd1d529c51b1e0d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1729d23396a84d61b69759a9e5ca10aed5176187388ec128e9ac8716c793c479",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "1799aebb90121ee414b6a163c9076a72e12556dbde096644509c007218c7048d",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.25,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "188514501c5865f1fb823e9848d5de6a984701714c576a6101c4401e974588b9",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "18a3d5e94572752c05d7f8760b3bf568e29753a3c55f365d44ef812e916981d1",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "197657228ceaa5394ef199864428a9c64117e78c3bd395a0a85fe495ed1aeed9",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1cada35af6b1c667b7c84b696c5c796409a8714e3298fbe07d1b869bafd64d69",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "1d32525f4e3bd1c4b33003c3de3b0f746350b9b9b4421df3453a91c3084acf7b",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.23529411764705882,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "205db2b0397d58100c4be9b17afe57e41d6edbb321bc0f2e013a533e6e9b323d",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2082acdba5e27c1f7bf22f4876de7035d7daeb03315317d03f889e65488134e9",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "213b351ed783b9d323de6a0ac311e8356a16609be7ba1ac561fdc74ff90638cf",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2166f833627cf88b9a8ad78fb4216579069f0374bf992de823684b5636fc23e5",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2278a82ce6e37ebbcdc018e425a10122aa024b49a54539c28a45b3aca42fdc0d",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "234043574198c0857737dd505f9ca96b969f4b7784e186bb0450cc89759968bc",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "235d300658eb729992c282259bcf42e82d54d4bc8ca3de53d00871ab20edf235",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "23b75d2f108ebb9649790bb50765183f7256f408a0d5fb1b17404147323e075e",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2455a778c5c46228bf6bea9aafdfd41150ead047ffa6f35782520ab48ddebb5b",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "249b8f5a612c94c6bd8b26a81f5249373cd3f46f1510bab9e63f754c58d6a459",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "27246a140f7a99208abe59231487cd7f29e32e251f8a99c6fcb8389952e49860",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2852d65c77015778c9e0768c2455b66ec85a1402e940238cc8d44a7813c33df8",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2a1d1890ae2ab4ac3f9628aa2662027ade06d7dc9f026d272794d68722fbfad8",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2cd0567d1a1cac98c49bd5d9dfacd77a46cbd27b0385b228b38c94a0d2ff3994",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "2faa5f0bc843f8a4fef33d775bc0e53de918ca2dea0feb438ec185c3dd28e5b4",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2fb7428cc35ec23b5ca11ce4370bb93c9e282ae4fab3634c4daeb2e0a012c35d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "2fd603ab2475029289fe13bed602705c9ed14d67734f56501b93fdbeba2d2372",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "30be46e8eabad10cc8ce3165a631205f0ffb95cd618346d99d301d98d10ba8d4",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "318d44b8394dca6dddd0a4944cd1a95c87367337247fbd08fd5386791ad3fe4d",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3302bd0c5926e0f9e8336f7a9cb94c684f853a2ccc3c859a6da71e9153ff0b91",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3453870916b7818de9bd2bcaf380ef2d720d748154a6993694da9419478d0291",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "345d5f426b488f6e1770fc83c7872b6e9d371ea7afd7c9d2200bcdc06a3904c8",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "34806c65e4df1a9140354090b0079c0718052179301beccd74c5821a9b71bcbf",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "34cbc284a53023e05b5d966b04d8e7ccd9be43382dead0fb106f6b57a7b3d7b2",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "34f5911bdb3dd8b3a0814e0b13eff80cec7dfb8af931212553d9665bbea7794c",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "35d87bb2cd845e44cdbdbc2380b84b105eef956a54c111a74b38ee9d9b0a30c1",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "35f01bbaf908b5056d6bcd748bec857a7e0a7e9a91ba381a6e695adf579f1533",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "366a4fc598d80a40dc8bb9774f0579bc6127d194ed2b432f816999ecb050760b",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "39c9ba8b36cb877493a8ce43769d29117d00ab50c9c155eee4343e68217b1f4c",
+      "attribute": "weight",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3a290c6577c60466bb31327ebee1dd2e4a956c40e922c10a7ab3d27712dcef1d",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3a3f59bae3607a8b2f4a7e2bad6f25490721432746085a066e0503d095b581f2",
+      "attribute": "material",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3ab3ad8bf8d444ff995d9c65bf74eb78d9a55a66afa28ddd7251e635aebfda58",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3b7556d5f717844598a397116ae25639cb80153965f62d3253170fdd5371949f",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3bd9c32dfffc28dffdfb670b0adf0823e285046f0fc6caee87288d6d3162a787",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3bfe7e5ceeacc5d74a4bc4f155ba47c82d585cdd194bb384388c4236d63c7c67",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3d6119d506182679ff530c69fc42ac5bf41e3e814c47fd26f075d3d132fa9bdd",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.15384615384615385,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3d8cffdd5d8840e70268cece529c997aba9f8937da797bdf6409e7e3b9d0d2f3",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3da0ea06af72e400d65afee0c6231f174232da08edb7de5bf7aefbff3f87eb85",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3e38225dcdbbf0b8bea13bd43f6491a4d0405cea2ecc799c9542ecb1430f65aa",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "3e6720b9229a432c67d0ea990dc8243ef6c2804bdb3aa7faf4bd8c33ad2c02c4",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "3ef8d1078c7c7d6211a81f8342037003633002a76b4fb883a60866be0ae400e1",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "400e83f755a4fccc0a7306be24e64cdbe3289889e1f88fa562344770615dbfe7",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "40aa38f9c6707b176b1b3f6e96a1f2035b0d2bed373eb89d8e5707b4ce78cdfb",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "414f5a8d8ef09711b3387a45071f3c9193ad5cc35d12e26aa69fda92d62ca5a8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.13333333333333333,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "418c9312f9b58159e52587e4c4ba16652ca0e12d95ddfef33f3a3773d5c0bca4",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4242916bdd85fdd6c4137d458ab7275057b378963fa0b60a85b0ddf37da4e791",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "43f184db0e1566645e5ce10495da38cb88cd8f5b558acfd6e48d7a4ecd12a03a",
+      "attribute": "weight",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "459d0ecfc89efec6e18779784a9cacb4378ebc698918bdcebec8321041619975",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "45aaa370dfc4c72540dd9633810059c72d6339f5137d6915bbd7f417f34291a5",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "464c968f4ef9ee85d54896e0528014c89a1b3397677e40394a6137cdfb66a902",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.3076923076923077,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "46ffaf521731113eb07a63f5f8fedb37ef0817cdbd21ba752e763af0cfd2401e",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "490884bd86b4eda377d25df5d3a8f6d592cc5ddfd04b4eba300d51868c82c526",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "49998bfcff4657fe6e0654b743e106b1e1754fbc326409ad171dd611593c030e",
+      "attribute": "style",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4a30c7e474b6edef5cb257299b067991d0e2467ad4b0e523c9b03c909697ef21",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4a325985d3f5213b1d34e24cf511598b3e6f6e89a9e2689cbb34e2406791b722",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4a6c8da84218e436f57333f7640e52c7d2a0cfc3401570c4610b077e718b1d6a",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "4b99dc7e91c526b2705b7e6ac19268b017957edce36c92922d0caacb5bb17cad",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "4c65632f83a7f4a9ea2b1cb5f5bc6b4469b1bda7371e17b5d3990ed4b009e325",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "511aa8e6024c7d692f28f4285b5889ec9698aec98ea53a332b0c5d374510a928",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5269d96c09ef974bceeb8f0b4439145279430977bdb415da8327e65e264a2b6f",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "527f419e44bdd9f210192d6bdfaa9d622092e82f24d3f01c04e893a3924614c6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "52c547400f598708453ad5705e11bdc984aeac4566865567c2a37bd5db5185ba",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "52ed3f8173766e71326f25f359840e75ff4e5a3323db1abe190c7ae3271ae82c",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "54d0d95c95a3c91f10b8d34648e9a32459d450d4c99024a198b74bd575414a0b",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "552cdfec3c98fdb941b85aac5ce80122937fc26689b90ce049a65cd7af777687",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "56978d775b38774def9e1111b59afb2d732c628315805b58cd0ba3d18faf79e3",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "56a77d1b02843240dac8c34335e6870c5246019c32eb8521bbd0fa6f3d0acc47",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "56e84160588d0b35a0c0993ebcedc906c0e5d9e15ac8f23baa9f96494282214f",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.15384615384615385,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "58c0f718e15f8bda2c321a80616c9f3183cce8f139c48876010f604a921956f8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5a93d40974d61cdf3d01e3f25199d3ec5cf9c9ec164fe89bd1d4f5f6e5492df0",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5aa4230a4ae36f9f55f006ee6252a30bef689db11bdc396d1512444df80c5fae",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5b7abe3b9929f61f7a1b847a56790eea8faa58c90761869378810a09d9b83ab4",
+      "attribute": "pattern",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5bbbbab13c15d55049b23e98e2f44c637fa921d1b88edc18bcca1224dcc07379",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5bdced5571de6a08f0a199b88abda0202ce58020ff4f431ad8b77bf4f76157bf",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5c2c3e56bd7a7f245c87e9e02508daec54f6a28010bd6a5b70ad68494ca92d80",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5d957703e8aea4acb3d2d08297fd48d9e31ad0c3ceb379d98ad2bb8294de964e",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "5db4c155529bfd02794898e4efd7d449b0a9ae64dba219dd818bfc1b65833980",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "5efb5036e3653ab6df2451725d55d0480abd015af52b426742f6dd218ad5547d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "606b7fe265f296442bf7ceb4a00819b4d00f556d1f8d59b344393884e6c2b9e7",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "60cf655134fb82d3b52ea94b85a44d4fe930616847b586b438d3f5af62794107",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "611eacd5ad6e317ab20b5db9d4a07e5d8abf66b94039a08e5e844f6385944d82",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "613427e1b05133b29c4afd62f471c9bee3ad045474d13e661f4f671ca2d4d2bf",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "627272dfdb308883a7bc2b26752e6ae8b0770e0bb2d436162f298a1477d2aa4d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6276865157befe213935143c2b44e312a0ed7d27baa12d67b2fc5f6f11d72b27",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "62cfbebc9621679bb1418dcb1054dba457e24de62bfecd0dc860f67287570886",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "62da439f20723b3367a51fc67435824f7c0d15c9daed27f9d242eece549ce6fc",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "639fd659bddbcbddc9da6b4b4566c1cebed33db2858384dcd7d28719e0cb8969",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "65963c9fff3ffa6db8c33cb181f1db57564e6ece3564b833ac1e8352c2880331",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "65b91d3226e298fddab32d0a6db79948cde691553bfc16de2a56d950e1d84893",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "66b667e4b88a8204069232802f0824b0dbad96ca9f6b2b540dc7253da26d7c08",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "67974d76e6da3ac9c8e9724ed3d4a2e385bf46cdf5c29ab7708da79796e12cb9",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "68176896f60831ccc8a72abee17081cbbf9f0aa8e11bdc9b7794c84315b370b0",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "682ac6df25cc553cae15e13c7722f23b6c4132d10a0caa96edac5f83c6021608",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "68f0a12abc65573425090d9110c22f212b097f4c90efe60ca1206a2ef599c7f8",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "691f4b04aefaa1da7d9439f8c3cd61d6986f49c0616ea9a3f11a2257ce743407",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4444444444444445,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6b08e75c74cd4bac54bc397cdc8cb00f46d88e53dbfabb66628aa196f9a93b89",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6c94d195ff5dd152998457e2e50723940efd852eeb75596078c4c42d1c0a5127",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6dcc9b67eb02a90b78d40709ba008e38514eb214ce876f2629fac7548f76de4a",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6e30ac126b5cbe8e75179abe3555016458aa4cdb166db56ba449fef07ebaa28a",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "6e8395a97fce1a98fedb8a8dace399f505ddcd1b5cc2c97769c0fa1fb08f92ce",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "6f1aee856b822835f2ac826425f4c22e174701a45b616527796bbde9b01454c5",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "705638d811eb82cd7b16fbfe4c8e07ec3c802b37414f64ed61539eb19d191e07",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "707b8d98a637117b063acb2534c46b02a5ecb60aa03f2df75bc340ac0d0f314d",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "70d580fd6939ab7b0e3dd0af791bf5f98c97b814420384320c469c72c0bcc5bb",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "73392627484a705d980db92edb2fc07b3712a2865d4e47dd9b58e5a7e88f117a",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "736204e12e036f66a8226f4ac13545efc576b0547cfc464666e4982f4e47aa00",
+      "attribute": "special occasion",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "74086dc154e42805d44c1aa988a29ffee68e994d10392e523a62b53bb27fea0c",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "74223457d94942ef2e2d2d3ac78de4dc87b55c645b2bdc7ff4359b96394c2b25",
+      "attribute": "weight",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7523e90dd9dcd096c2400e1802858c56da69085f4d480aff7c89ce1b870df464",
+      "attribute": "weight",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "753aea8a7f2d8a4cb6e943ac7eb6124cd5328acb6c2cfc2841e439f70d70db3a",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7585bc61e495a585faa1f215d92221dd310f42aee74c4acd64d94bec0d7cb4c8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "75b71242c49fc94a614760a32ca25ad8dda02031c7de1a6a3fb82efb52a3dc37",
+      "attribute": "special occasion",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "7898c3101224ea8ee1ba0858ff894c885533e9b6981569c301c2cb22ea60084a",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7a0f071fbc4b85538f69188bc8691ba57aa900fc6268d8db835556447cd2c4ef",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7b383726356b46dd2a556cda6df059dc3999bb61cf22d863cfa0682cefd2835a",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7d52dc02a5e94f059dea98b906965ae48278c604e7b154850e1fd28be4cd201b",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "7dffd4e9378b3b05f33068ef2b5103e5867f5a1091cbfe3278a4e72e76d303da",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "81c28c59be9cff33766364aefa2257d7ef69bddaed7958f13d2f3ac0853141f5",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "82de079bf4c49a08a910f14334e246d6853d309579b9c04e000c0dc161793d0d",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "83a972c97770df0a0a6f2a1938f868af91e0a2f5290b4346d3eee3a1c2ce483f",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "83dd65542511f694d11043f80b3fecb01ea92b8d355a1d9039a21a99dfc09711",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8454016366dcdd868dfae885462b5a0fb70e678debfe55e2fbaff347397f542b",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "84b39d0960123312574be95b18c52030119f71cc01c497914722b55256b16f90",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8584b919b89347b779840b9d7ef1214c4475e7df7734868f8520b93a5c1a109b",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "85f41745c14a72b633dd5d8b7f4b5fe6da21c2f8a3e7d137f9837fc86350ff54",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "87200e764ea9f7dd6f3e15f09bee2bbefe9d72089f7c611aa6ab5cf5aa4c179f",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "87db19f3d1d50693bd7374e0041f68588c83a54e32fd77f8c445ac6f7b3cb649",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "88a2b5dc0d0fab1e9a64728bbf6285da0757bc81a6437f85b42155f595e3a53c",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8bb6c1d341ca6482fe86bd0e04861e22994c191c4cd097b2e3219edfd2caa610",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8bce99c8c92c207b39a4fb2921170c36bfcf9d053b62d9c1b9e1b4e532ae5677",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8beab3d72474062f95401870898fc523b825feef72d77539db5f39043b7f8a84",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8c38201f9a5a69f282f223b646530d79968fde90e3bcb49c79a40f4df5fdb762",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8db249581369afc845ed80039a97768ef3188ddae67fd61de078f7d415d5e0b8",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "8e34b3e3501a83be3d215feef19cbb9d763f561ec22bf59e0e632888fb0577a0",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8f3973b7c5a71278b894d724f572ed4dae7670e2b0107069e6f8aaa672f2df47",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.09523809523809523,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "8fe9c0de5d7bbefeaeca3f73ee40ca35c022eca75e1c41073d8c6bfa0b1decec",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "902caace2f531a92c387cc29a76d79ef2ee07986bab412bfe980ea94ba54b22e",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "90b9e9f4ba6c89d92b1b6f177f5ad78ef7894d0c1d7ed5ffaece57235c064bdb",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "914d62ae5f6a574fe097fde4b8003ada1bd5fef451107388dcf9d368535459fd",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.3076923076923077,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "91b814d565f0badf63234166d376d78afec5ef94a366b77b60276b908ef60805",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "93a18dd04ad2c0949739fc6667411980f98ca67c16fae6b582faae1a1a73f218",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9485702904351c161c737868fa042f76f1312a406a80244412a1274987399412",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "94db6fab6612d1836c375362fdf7de8ddc20b8318b577c1b4fc68ea7cfd730df",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "952386fefd546f32ab57e45d15d6b44f95094e373192500d135bb3bee1c97bff",
+      "attribute": "style",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9972ca31afe06a8232c874d3d835de17132587bb33c0137ff92e3f14f04f787d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "99c62b3e45f9539d7ae564e634fe77864f74e20426ef74431ad2a6fd26057df5",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "9a0ec20bf10794e55ebe29be3cd6e9e7387aac7e456184eedbca16082d82eb4c",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9b978b3b1cf6b5da54642cf2319b67559b61cb2ae7f2dbd88fe55c3016fc4f56",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "9f0ff7b503d0834e689a3bdc601ca3c89474b2ceff5e6cb5b8ee6895ed75b236",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a0100bd59f3e6936d1c5c7f1fff857db006c35c65b819a2df5596d3d2f16ac63",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a0a1462c86d9cf12278e5abbaa36f02d6a6585f3d3abe356f782c6adf777db06",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a10cdebd5f5c58f026e705d206c5c9047c43fcac6e80bf1994a89c48b8a8d429",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a1f4b0957a4ee3f30fe9e618a1dbf18a34fcbbfca5964af3beacb2311aaf56d8",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a272e5d2649c0340b744d3b7566ff8720a8c41f22c44726bd2c2090929be8f27",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a330b36c3136186608563057c39f92a7a22920a718cea262fab96a35f5425dc4",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "a355087a408c0b8e03e840b2aa4f916583b6dca50cbb5850c3becb6e193982ef",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "a3ebb2a2576b28d6e6a4d83e4d30d731b3df8a5fa5d924f86f3c3a5f12257905",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "aa12d26c8320c964c8c1bc4dca208db5c6ec0f15a5a5c0621643d5fc6741104b",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ab6ee5f6ceea89537c2f9e6bde97376ff8ca890062f71d734300becc81bfb851",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "abdbccb031c841f4f2cda106d1a1ff8a1d5e20042edfaea841ab53d3ec542139",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ac2a095e2d72f0f6e2815f47995458b678ce1916c510b978587f2535abed1287",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "aeb978fe69e925ecfa2bea2ce07544a641b1196b64224e908365313d86c47e98",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "af566e4b3c1cd43912f9eb9be2d61cd0e4fd19be4ed362f8aeafefa29ef72163",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b0e34657aa75c3b306db4fe5a0e1722c725d633e852ea51e91c9f7b4f9545abd",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b2c0eab63f812d53ffc6347b5dfc7f75fd715365a05192ff88b53d1beb45c6e1",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b3961c0567d02e738840c826b8cd5a2f6628a98b146907de41470f5e74da767d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "b6c4ef057348575f2db8df9ee7cbe8b55635c38c95bf09d571d7b15fec1ceca3",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "b8ab2532f3240b86a414b5d2b4b602618fcf4eb08a1bd3caa123aee1688e24d4",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "baf66a2b0bc7e92a73bd34052c0c373b2faf644b5d6c3299703378bc3009620e",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bc4f668f4a1494d8ef05032f905b7b7e0333913733a1bde285c43947e38665c3",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bcf6e23629b4202f0971277707ae0ef3f267039b2131ee11bfb4ea231e91f234",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "be38f9207e6cebf54e99a0d62486a82a9567b1e3d0d5caa98fc9580cb98e722e",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bf38d067da1332a93bec562455f24b3af2bc18ba54d13900f0fcfef02530d688",
+      "attribute": "weight",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bf663b4f6645729a5dfebf52694ec8b0fc230fe7dfabeeae1d9cf9d6cbbdcc84",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "bffb20ab8ab96b6203730ac992070526c3a798d87a75614fee3a28fc9cb4a03d",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c01f2c5d170256d640087343d3373cb936080ebd80d1fe91033befe64810a4be",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c023540a27f0740b70f47136de243d5d82245b091ab5e88b37cb69196bcc1aab",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c0330e82aad6746c50b8049278b3f691607f74ee80987beb3217b146401ea7d2",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c094620aee796a269d95db343443b4f8852aadc6b7889e113c1a565b90b13c8e",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c0d9cba06d13592c069b597462bade2c1acd349a3b1e187b7bde497c5c33b764",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.2857142857142857,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c1d30a0c9095bfaa5991ce964ea769864efd7b3d311b37d1c7288d51eae4093d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c1e91ad129379aef62475faeb65ffa53a20954176a66bd184455827f26ccdea6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c202d7b61e53327d740ab1ab2a96f4241d954c2cb1a2da82f4d8431acbc4469d",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c217ee0a253ad466a343bbb760244474820374aa1543a32d3f9261e2d3162623",
+      "attribute": "special occasion",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c2b0d8922d2551a01bb810244f796f44e8ca0de299570a351dd3103509b340af",
+      "attribute": "weight",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c38147a8bf7df32752584da39bd22a01e7df56f1c875b483e2278ef5211cc451",
+      "attribute": "special occasion",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "c3f4e59581d1da41da3918fb1956942d05e74522749d9e1ab3ad2bd045d8f29e",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c41a80e0d5d9d6e53a58936d88a396189daef60298f50914104cfe1ca02954d8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c6e3936554a4db3d80edea58f83e19c9b9b3e5c3c90cb3d206c33b7818c3e426",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "c9c07ec08978122c66490fcd79e386ad62b45d0cae2a75cea9827e8e73b02e35",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ca164f8e8fa801b704e4ed7ff50b7530e9abcc841c974ed5d33e9d9f53e57be2",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ca94d5225f07216aea4d4a5fe5d00145dd3a530192a3ad9d8e40b2e0c4dcb9c2",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cb27ce0e2cde2e3c105d39a33dc3977d92d76b4f20590e58335fb5890a14e33f",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cb7597e9357fabc29ca609721bbeecb88c8bdf02b648aa50daf4d09d220e1cb0",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cb97c1c4ef9fb54ddc043fc90c2f3b781e0030f0a5a3c1ff19118b7b04f4f335",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "cc89b77eed501273726852f2f5252d4432dccfee08e991d0b20467dda4c35cbc",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "cc9f36a0505f5e6a37d58aca9ac33a57523461910191fe7117bc1a09b70ed995",
+      "attribute": "style",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "cf93b55dfd6a2208658165fb0dff4e9a39e42efbc7b6fa133230a7ee5ffd21fd",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d050d8e9750cf861fbebdaf1ca1192a895e5d0b96aefee142d90c454177d67ae",
+      "attribute": "style",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "d65e1e93103a9988b9da2639d23833b14601b330b38052aabc90a0096eab9cd2",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d69c5e6c4fa97d044cbd332ddcca40589fd1d89163e21d33de6f530a6a30b6a9",
+      "attribute": "type",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "d790026e4e9ae7ef9f152f868b4be1df269547fc10d8809ddb2748510c88d4a7",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.33333333333333337,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d9579dacaea4f30046507b15e8c56e44f4e2a55cac22355f04f7618f2691b4c7",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "d992a2af9641596a3891f60730fdbc516da3f39f5543ec8e099eed31ef84bd4c",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.22222222222222224,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "da47ddbac1be3550d67de5642ddc0fd94d282f35c91c18645e95175110d12584",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.3333333333333333,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "db6a6efa0bb7a381db78ebfaddb3b73d7d9b673153572a797e55f99301e0638a",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "dc9c375a0ae3d7199b0578877f2e7a4a360a2849a718ac19638c7da84880d32e",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5714285714285715,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "dd044efe31dd2e09209e0c45fb66e4b0e0dfb35ef7a300b33c32dd63e74eabad",
+      "attribute": "material",
+      "valid_json": false,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "dd2f02c9e7de247fa9ed99e6daed6833aa0b4ae33085c187c34a0ff1c350e44c",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "df72b7f7eeba9747da07d64228e138c42e79887ffbe69c5260167bba7638a025",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "df8a277e19de666547cd39af6e77508c742f32ed5db0c36ce491769227833007",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "dffe65e3c82e30253042d87363d61d2cb6f6d83564c2a9424e52e6adf2f10b50",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e06d3dba82137dcb9af63f51a8a6272c34ddd5907a06f1bfecd876e7d6cb4060",
+      "attribute": "pattern",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e0c9c529ca19b45a770cad78a2a6a09d9ce6c61650a876a7bc0059732d001000",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e3bb51998197452097d9e1198929deea0e3d4a094f9ddcb9b6d6ad459f5ba790",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e4ffa93be70f82f72947bdea4b9e80c7810ae51c8b5504be08bda3ac200422c2",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e506152f662ba5ea4028de41c5e49ed6843e6db6e4c9dfd05df6dee12bf26330",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "e73a9f48265e03ae17534cd97035903422dde7be7a6e697ee94a3b3aef6d652f",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.8,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e74c9c55899ae262abfabc2c6c7b8d9111286d9e9610b195c5b660f400272d48",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "e85de1185a8393264eea3d2e08b452f136a26563f84622417ed18557ec6c6995",
+      "attribute": "neckline",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ed4c72885d235ece4d328acc4b1f8fc3152f0895bcb207d31a05e7962264a98d",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "edb57b0b0d299725e7190df948f29a36f03480f10477424dcfe080761538dddc",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "ef732d4c809a2ff4f70ee383d3ac11731703db82d696dcc43dc72e000b8c1251",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "f0cf2b7843dd554a12209a6a7b677ed00f42f7be783a0628973549bfc805fe6b",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f1066c13f6f9d21e59979affc8091aeea6f5e927c62fc90b05b7a70e6bdabaab",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f1e8bac1043db4e9e40f25ac02b08f7fd2fda2d5d32238b7ec7ef19bcc352f59",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f29a74b6444a32af0aa215888356a8f43ba99d0c3a4340e89a48c1e18fb947cc",
+      "attribute": "form",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.6666666666666666,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f29da7f814edd80a1c00cdd62abc471ac18529cdfecbb8a7db816be3c5eee669",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "f2b42e676b2b3a83a0c486b7e9a0dce5a324d516e4810c3fa8e2647be917f93d",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "f2cb1a13ed21a0ccc7c2157ebaa7ceeadb7a8bae3f877b42bf990078a548b04e",
+      "attribute": "style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f36cdc1bc0dd7fe7ab876f5df2ffefd15bde8ace7120c8abba7febb7c61558d6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f39298c6047d7478ccdb2a8d1226e45a9f69c33db14e83987b9301e3d831dae6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f44b9e71c983e5245edffe781590ad3c608b9df089df417e174d650793d5afd8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "f4911c891f27084598b7106947d18297229dd98c649c3b78d3b651250db00dd5",
+      "attribute": "special occasion",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": true,
+      "joint_value_source_match": true,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f516514e0a00a4cf88c40fc147113e7cb58559a0c7ad8359900efb7d9fde41e0",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f5947fc6ee301173825467e494ddac09c9f637cdc4da51edf80aa785c2e94ffa",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f613e0b6259faa91661a9656f4ee115440b62bb5ea9e979e256cfe638a56c2a8",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f634a6899d405b8627d0ed469e4f24cdec21c5773c6b80faf352235f95d131ca",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.4,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f641ab25098804f633a7d222c5da76f6d1a81e328a7c082d97a632160a81dc34",
+      "attribute": "material",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.5,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f685d68690024f211160ca45cc6307364e4a1baac395f039b585156914ef8a54",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f71edd80f7988e155c4afcb9c9f0242eabd9effe5f514fab5838a48a8fbce2a7",
+      "attribute": "sleeve style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f722a28d79ecff99dd3bf9b7b3280a27dc55b259b1342460293c5cc8cfe12f29",
+      "attribute": "silhouette",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "f81c2d6bb6a0e811853aba79a378dbf5645aad81af10b8113188887717cc3fa6",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": true,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 1.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fb5105df3ecf3c391462eaf1b8cd51ba84a41cb06543463a4e5a41cddbb05004",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": true,
+      "joint_value_source_match": false,
+      "token_f1": 0.25,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fb96161ae9dbf004633d99df778db38abf26b0ba830a46469ef3b6468eed4643",
+      "attribute": "quantity",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": false
+    },
+    {
+      "record_id": "fbe8f8e5c50e78f2d37b46b8e2e7224e22ccfdd486bedbca58d38596339fce32",
+      "attribute": "heel height",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fcb0356ee4e3805744e1785884aa6ce07dd7c965b00c3c08267d42c816791ba9",
+      "attribute": "type",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    },
+    {
+      "record_id": "fd558fdfb620f88bec3af809368177b7d8ade89a62ef3ddb29340975f9736116",
+      "attribute": "athletic shoe style",
+      "valid_json": true,
+      "value_exact_match": false,
+      "source_exact_match": false,
+      "joint_value_source_match": false,
+      "token_f1": 0.0,
+      "missing_value_detection": true
+    }
+  ]
+}
